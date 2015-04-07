@@ -2,6 +2,7 @@
 
 ### make_fig(numpy_rast, title = False):
 function to set up an initial figure
+
 returns 
 * fig    figure handle of newly created figure
 * im     image handle of current image data on figure
