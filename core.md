@@ -1,0 +1,13 @@
+The core module houses functions that assist in data formating, path manipulations, file naming, logical checks, etc for use in other functions within dnppy
+
+#### Functions
+* **create_outname**: Quick function to generate unique output filenames for use in iterative functions
+* **list_files**: Simple file searching function with "contains" and "does not contain" parameters
+* **check_module**: Checks availability of an external dependency and directs the user to obtain it if it isn't available.
+* **rename**: Renames a file
+* **move**: Moves a file to another directory
+* **exists**: Verifies that an input string leads to a real file or folder.
+* **del_empty_dirs**: Used to delete empty folders, useful for cleaning up temporary workspaces
+* **enf_list**: Used to sanitize inputs to many functions, enforces list formatting of its input, even if its one item.
+* **enf_filelist**: Sanitizes inputs to remove all string entries that do not lead to a real filepath
+* **enf_featlist**: Sanitizes inputs to remove all string entries that are not of a valid ".shp" extension
