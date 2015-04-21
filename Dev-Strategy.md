@@ -6,9 +6,7 @@ This dnppy repository is meant to be an evolving codebase for use by DEVELOP par
 2. Provide useful tools for our projects end users
 3. Provide useful tools for the geospatial community 
 
-#####Methods
-
-There are some best practices for coding python modules and scripts for use as ArcMap toolboxes, and every effort to adhere to them should be made. This includes using a distutils based distribution method so the dnppy module automatically gets placed in the ArcMap installed python directory so it loads effortlessly as a “native” toolbox. Additional details will be provided through GitHub examples here.
+*** 
 
 #####Key Functionality
 1.	Make NASA data easier to find, download, and use in geospatial environment
