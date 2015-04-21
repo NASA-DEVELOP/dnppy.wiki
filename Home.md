@@ -16,17 +16,17 @@ For new programmers wanting to add new functions, meeting this help documentatio
 
     def multiply_by_two(some_input):
         """
-        This should be a brief one sentence description of what this function does
+        [Brief description] This trivial function multiplies the input value by two!
  
         You can continue to write text for as many lines as you want, include 
         detailed descriptions  of inputs, outputs, and use cases for this function 
-        or class defintion!
+        or class defintion! All text in these quotes will be printed when a user calls
+        help(multiply_by_two).
         """
 
         some_input = float(some_input)
         some_output = some_input * 2
 
         return some_output
-
 
 NOTICE: DEVELOP participants intending to use dnppy and a git environment to manage their teams programming efforts or deliver products to project partners should refer to the internal dnppy DEVELOPedia page and log in with their credentials. The dnppy page can be accessed through the Geoinformatics home page.
