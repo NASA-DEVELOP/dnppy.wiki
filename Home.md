@@ -18,8 +18,9 @@ For new programmers wanting to add new functions, meeting this help documentatio
         """
         This should be a brief one sentence description of what this function does
  
-        You can continue to write text for as many lines as you want, include detailed descriptions
-        of inputs, outputs, and use cases for this function or class defintion!
+        You can continue to write text for as many lines as you want, include 
+        detailed descriptions  of inputs, outputs, and use cases for this function 
+        or class defintion!
         """
 
         some_input = float(some_input)
