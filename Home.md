@@ -12,7 +12,7 @@ For example, a user wishing to better understand the `project_resamp` function i
 
 This method ensures users always have access the the most up to date help documentation, enforces a good internal documentation standard for new code, and is identical to the method with which users can find help documentation on all other python libraries.
 
-For new programmers wanting to add new functions, meeting this help documentation standard is easy. Classes and functions you write only need a dosctring below your definition statement, enclosed with triple-double quotes. For example:
+For new programmers wanting to add new functions, meeting this help documentation standard is easy. Classes and functions you write only need a dosctring below your definition statement, enclosed with triple-double quotes. This text will automatically show up when a user requests help on the function, for example:
 
     def multiply_by_two(some_input):
         """
