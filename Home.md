@@ -10,7 +10,7 @@ For example, a user wishing to better understand the `project_resamp` function i
     >>> from dnppy import raster
     >>> help(raster.project_resamp)
 
-This method ensures users always have access the the most up to date help documentation, enforces a good internal documentation standard for new code, and is identical to the method in which users can find help documentation on all other python libraries.
+This method ensures users always have access the the most up to date help documentation, enforces a good internal documentation standard for new code, and is identical to the method with which users can find help documentation on all other python libraries.
 
 NOTICE: DEVELOP participants intending to use dnppy and a git environment to manage their teams programming efforts or deliver products to project partners should refer to the internal dnppy DEVELOPedia page and log in with their credentials. The dnppy page can be accessed through the Geoinformatics home page.
 
