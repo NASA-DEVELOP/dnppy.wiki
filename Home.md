@@ -12,4 +12,20 @@ For example, a user wishing to better understand the `project_resamp` function i
 
 This method ensures users always have access the the most up to date help documentation, enforces a good internal documentation standard for new code, and is identical to the method with which users can find help documentation on all other python libraries.
 
+For new programmers wanting to add new functions, meeting this help documentation standard is easy. Classes and functions you write only need a dosctring below your definition statement, enclosed with triple-double quotes. For example:
+
+    def multiply_by_two(some_input):
+        """
+        This should be a brief one sentence description of what this function does
+ 
+        You can continue to write text for as many lines as you want, include detailed descriptions
+        of inputs, outputs, and use cases for this function or class defintion!
+        """
+
+        some_input = float(some_input)
+        some_output = some_input * 2
+
+        return some_output
+
+
 NOTICE: DEVELOP participants intending to use dnppy and a git environment to manage their teams programming efforts or deliver products to project partners should refer to the internal dnppy DEVELOPedia page and log in with their credentials. The dnppy page can be accessed through the Geoinformatics home page.
