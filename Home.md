@@ -1,6 +1,9 @@
 ### Welcome to the dnppy wiki!
 Teams in the DEVELOP program increasingly find themselves using some level of programming to manipulate project data. Most of the time, this data manipulation is performed in Python. The DEVELOP Python package, referred to as “dnppy” (pronounced "done-py" as it uses Python to get the job done) was created to improve institutional knowledge retention, open the DEVELOP toolkit for public contributions and use, represent DEVELOP in the public domain, and put more power in the hands of new participants the first day the walk into the program. It is a social media, programming capacity building, and educational endeavor.
 
+For more information about the NASA DEVELOP program and the projects teams conduct 
+utilizing NASA Earth Observation Data for society please visit: http://develop.larc.nasa.gov/
+
 ***
 ### How to use this wiki
 This wiki is intentionally kept brief. It lists modules and functions that can be found in dnppy and their intended use right from the sidebar. If you spot a function you want to know more about, use the python interface to view the codes internal help documentation.
