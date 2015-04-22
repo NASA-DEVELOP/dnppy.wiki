@@ -1,1 +1,1 @@
-nothing yet
+dnppy is comprised of several modules, each with its own purpose. Check out the sidebar for more info.
