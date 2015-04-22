@@ -23,8 +23,8 @@ For new programmers wanting to add new functions, meeting this help documentatio
  
         You can continue to write text for as many lines as you want, include 
         detailed descriptions  of inputs, outputs, and use cases for this function 
-        or class defintion! All text in these quotes will be printed when a user calls
-        help(multiply_by_two).
+        or class defintion! All text in these quotes will be printed when a user 
+        calls help(multiply_by_two).
         """
 
         some_input = float(some_input)
