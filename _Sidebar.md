@@ -2,7 +2,7 @@
 * [Home](https://github.com/nasa/dnppy/wiki)
 * [Dev Strategy](https://github.com/nasa/dnppy/wiki/Dev-Strategy)
 
-**modules**
+**[modules](https://github.com/nasa/dnppy/wiki/convert)**
 * [convert](https://github.com/nasa/dnppy/wiki/convert)
 * [core](https://github.com/nasa/dnppy/wiki/core)
 * [download](https://github.com/nasa/dnppy/wiki/download)
