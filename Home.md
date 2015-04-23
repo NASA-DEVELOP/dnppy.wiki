@@ -25,9 +25,9 @@ For new programmers wanting to add new functions, meeting this help documentatio
         [Brief description] This function multiplies the input value by two!
  
         You can continue to write text for as many lines as you want, include 
-        detailed descriptions  of inputs, outputs, and use cases for this function 
-        or class defintion! All text in these quotes will be printed when a user 
-        calls help(multiply_by_two).
+        detailed descriptions  of inputs, outputs, and use cases for this 
+        function or class defintion! All text in these quotes will be printed 
+        when a user calls help(multiply_by_two).
         """
 
         some_input = float(some_input)
