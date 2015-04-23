@@ -16,4 +16,4 @@ or, since the time_series object is actually within the time_series module,
     >>> from dnppy.time_series import time_series
     >>> ts = time_series()
 
-Both options above will work, and create variable with name `ts` as a time_series object, with all of the inherent methods and properties.
+Both options above will work, and create variable with name `ts` as a `time_series` object, with all of the inherent methods and properties.
