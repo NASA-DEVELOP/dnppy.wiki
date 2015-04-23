@@ -22,7 +22,7 @@ Users wishing to use dnppy with little to no programming background are encourag
 * https://wiki.python.org/moin/BeginnersGuide
 * http://www.codecademy.com/tracks/python
 
-
+***
 For new programmers wanting to add new functions, meeting this help documentation standard is easy. Classes and functions you write only need a dosctring below your definition statement, enclosed with triple-double quotes. This text will automatically show up when a user requests help on the function, for example:
 
 ```python
