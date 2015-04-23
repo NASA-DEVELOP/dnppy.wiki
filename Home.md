@@ -22,7 +22,7 @@ For new programmers wanting to add new functions, meeting this help documentatio
 ```python
     def multiply_by_two(some_input):
         """
-        [Brief description] This trivial function multiplies the input value by two!
+        [Brief description] This function multiplies the input value by two!
  
         You can continue to write text for as many lines as you want, include 
         detailed descriptions  of inputs, outputs, and use cases for this function 
