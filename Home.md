@@ -10,13 +10,16 @@ This wiki is intentionally kept brief. It lists modules and functions that can b
 
 For example, a user wishing to better understand the `project_resamp` function in the `raster` module can gain access to that information by opening up any python shell (such as IDLE) and using the following commands.
 
+```python
     >>> from dnppy import raster
     >>> help(raster.project_resamp)
+```
 
 This method ensures users always have access the the most up to date help documentation, enforces a good internal documentation standard for new code, and is identical to the method with which users can find help documentation on all other python libraries.
 
 For new programmers wanting to add new functions, meeting this help documentation standard is easy. Classes and functions you write only need a dosctring below your definition statement, enclosed with triple-double quotes. This text will automatically show up when a user requests help on the function, for example:
 
+```python
     def multiply_by_two(some_input):
         """
         [Brief description] This trivial function multiplies the input value by two!
@@ -31,5 +34,6 @@ For new programmers wanting to add new functions, meeting this help documentatio
         some_output = some_input * 2
 
         return some_output
+```
 
 NOTICE: DEVELOP participants intending to use dnppy and a git environment to manage their teams programming efforts or deliver products to project partners should refer to the internal dnppy DEVELOPedia page and log in with their credentials. The dnppy page can be accessed through the Geoinformatics home page.
