@@ -17,6 +17,12 @@ For example, a user wishing to better understand the `project_resamp` function i
 
 This method ensures users always have access the the most up to date help documentation, enforces a good internal documentation standard for new code, and is identical to the method with which users can find help documentation on all other python libraries.
 
+Users wishing to use dnppy with little to no programming background are encouraged to check out some of the external resources, starting with this convincing (news article)[http://www.thehelloworldprogram.com/python/why-python-should-be-the-first-programming-language-you-learn/]!
+
+* https://wiki.python.org/moin/BeginnersGuide
+* http://www.codecademy.com/tracks/python
+
+
 For new programmers wanting to add new functions, meeting this help documentation standard is easy. Classes and functions you write only need a dosctring below your definition statement, enclosed with triple-double quotes. This text will automatically show up when a user requests help on the function, for example:
 
 ```python
