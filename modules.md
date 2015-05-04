@@ -3,7 +3,7 @@ dnppy is comprised of several modules, each with its own purpose. Each of these 
 The `modis` module has a function within it called `mosaic_modis`. Users can call this function from any python script or shell with:
 
 ```python
-    >>> from dnppy import modis
+    >>> from dnppy import modis         # import the modis module from dnppy
     >>> modis.mosaic_modis(filelist)    # execute the mosaic_modis function
     >>> help(modis)                     # print help summary for modis module
     >>> help(modis.mosaic_modis)        # print help summary for only the 
