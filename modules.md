@@ -6,7 +6,8 @@ The `modis` module has a function within it called `mosaic_modis`. Users can cal
     >>> from dnppy import modis
     >>> modis.mosaic_modis(filelist)    # execute the mosaic_modis function
     >>> help(modis)                     # print help summary for modis module
-    >>> help(modis.mosaic_modis)        # print help summary for only the mosiac_modis function
+    >>> help(modis.mosaic_modis)        # print help summary for only the 
+                                          mosiac_modis function
 ```
 
 similarly, some modules and classes can share names, such as the `time_series` module. These can be used with either of the following.
