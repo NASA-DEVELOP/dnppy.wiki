@@ -1,4 +1,4 @@
-The `cor`e module houses functions that assist in data formating, path manipulations, file naming, logical checks, etc for use in other functions within dnppy
+The `core` module houses functions that assist in data formating, path manipulations, file naming, logical checks, etc for use in other functions within dnppy
 
 #### Function list
 * **`create_outname`**: Quick function to generate unique output filenames for use in iterative functions
