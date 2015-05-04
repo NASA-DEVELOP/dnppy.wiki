@@ -1,5 +1,9 @@
 The `core` module houses functions that assist in data formating, path manipulations, file naming, logical checks, etc for use in other functions within dnppy
 
+
+#### Use cases
+
+
 #### Function list
 * **`create_outname`**: Quick function to generate unique output filenames for use in iterative functions
 * **`list_files`**: Simple file searching function with "contains" and "does not contain" parameters
