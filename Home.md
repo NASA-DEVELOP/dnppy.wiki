@@ -6,7 +6,7 @@ utilizing NASA Earth Observation Data for society please visit: http://develop.l
 
 ***
 ### How to use this wiki
-This wiki is intentionally kept brief. It lists modules and functions that can be found in dnppy and their intended use right from the sidebar. If you spot a function you want to know more about, use the python interface to view the codes internal help documentation.
+This wiki is intentionally kept brief. It lists a few pages of background reading in addition to modules and functions that can be found in dnppy and their intended use right from the sidebar. If you spot a function you want to know more about, use the python interface to view the codes internal help documentation.
 
 For example, a user wishing to better understand the `project_resamp` function in the `raster` module can gain access to that information by opening up any python shell (such as IDLE) and using the following commands.
 
