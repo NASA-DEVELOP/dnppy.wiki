@@ -4,7 +4,9 @@ The `modis` module has a function within it called `mosaic_modis`. Users can cal
 
 ```python
     >>> from dnppy import modis
-    >>> modis.mosaic_modis(filelist)
+    >>> modis.mosaic_modis(filelist)    # execute the mosaic_modis function
+    >>> help(modis)                     # print help summary for modis module
+    >>> help(modis.mosaic_modis)        # print help summary for only the mosiac_modis function
 ```
 
 similarly, some modules and classes can share names, such as the `time_series` module. These can be used with either of the following.
@@ -22,11 +24,5 @@ or, since the `time_series` class is actually within the `time_series` module,
 ```
 
 Both options above will work, and create variable with name `ts` as a `time_series` object, with all of the inherent methods and properties.
-
-Remember, if you want more help with a module or function, use pythons `help` function. For example:
-```python
-    >>> from dnppy import time_series
-    >>> help(time_series)
-```
 
 You can explore the modules of dnppy right from the sidebar!
