@@ -1,6 +1,6 @@
 #####Scope
 
-This dnppy repository is meant to be an evolving codebase for use by DEVELOP participants as well as end users. All code should be directly relevant to DEVELOP projects. The structure is tailored for us in an ArcMap environment, and should minimize external dependencies outside the python modules shipped with ArcMap 10.3.0, which includes python 2.7 and the SciPy stack. However, since ArcMap also allows R scripts to be used as ArcMap tools ( at version 10.3.1), it may be appropriate to include R scripts within dnppy. General goals are as follows:
+This dnppy repository is meant to be an evolving codebase for use by DEVELOP participants as well as end users. All code should be directly relevant to DEVELOP projects. The structure is tailored for use in an ArcMap environment, and should minimize external dependencies outside the python modules shipped with ArcMap 10.3.0, which includes python 2.7 and the SciPy stack. However, since ArcMap also allows R scripts to be used as ArcMap tools ( at version 10.3.1), it may be appropriate to include R scripts within dnppy. General goals are as follows:
 
 1. Enhance the experience of the DEVELOP participant
 2. Provide useful tools for our projects end users
