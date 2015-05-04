@@ -41,5 +41,3 @@ For new programmers wanting to add new functions, meeting this help documentatio
 
         return some_output
 ```
-
-NOTICE: DEVELOP participants intending to use dnppy and a git environment to manage their teams programming efforts or deliver products to project partners should refer to the internal dnppy DEVELOPedia page and log in with their credentials. The dnppy page can be accessed through the Geoinformatics home page.
