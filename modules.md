@@ -22,3 +22,5 @@ or, since the `time_series` class is actually within the `time_series` module,
 ```
 
 Both options above will work, and create variable with name `ts` as a `time_series` object, with all of the inherent methods and properties.
+
+You can explore the modules of dnppy right from the sidebar!
