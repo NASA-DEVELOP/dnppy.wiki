@@ -14,7 +14,7 @@ similarly, some modules and classes can share names, such as the `time_series` m
     >>> ts = time_series()
 ```
 
-or, since the time_series object is actually within the time_series module,
+or, since the `time_series` class is actually within the `time_series` module,
 
 ```python
     >>> from dnppy.time_series import time_series
