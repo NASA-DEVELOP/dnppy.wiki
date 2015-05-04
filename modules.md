@@ -23,4 +23,10 @@ or, since the `time_series` class is actually within the `time_series` module,
 
 Both options above will work, and create variable with name `ts` as a `time_series` object, with all of the inherent methods and properties.
 
+Remember, if you want more help with a module or function, use pythons `help` function. For example:
+```python
+    >>> from dnppy import time_series
+    >>> help(time_series)
+```
+
 You can explore the modules of dnppy right from the sidebar!
