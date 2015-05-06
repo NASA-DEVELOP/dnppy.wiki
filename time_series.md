@@ -57,7 +57,7 @@ notice that we used the column name for temperature data from our weather file. 
     ts.rename_header("TEMP","Temperature")          # give header better name
     ts.rename_header("DEWP","Dewpoint")             # give header better name
     
-    jul21 = ts["2013-07-21"]                        # pull out subset for july 21st
+    jul21 = ts["2013-07-21"]                        # pull out subset july 21st
     
     jul21.column_plot(["Temperature","Dewpoint"],   # make plot with labels
             title = "Temperature and Dewpoint",
@@ -68,13 +68,13 @@ notice that we used the column name for temperature data from our weather file. 
 This is much better, but now we decide that we don't just want july 21st, but also the days on either side of it. To do this, we can use an overlap_width in our subsetting command to make more of a moving window through this time series, centered around july 21st.
 
 ```python
-    ts.make_subsets("%d", overlap_width = 1,       # re-subset with 1 day overlap width
+    ts.make_subsets("%d", overlap_width = 1,       # subset with 1 overlap
                     discard_old = True)            # discard the old subsets
     
     ts.interogate()                                # print a heads up summary
     
-    jul21 = ts["2013-07-21"]                       # pull out the new july 21st subset
-    jul21.column_plot(["Temperature","Dewpoint"],  # plot the data again, save it this time
+    jul21 = ts["2013-07-21"]                       # pull july 21st subset
+    jul21.column_plot(["Temperature","Dewpoint"],  # save the plot this time
             title = "Temperature and Dewpoint",
             ylabel = "Degrees F",
             save_path = "test.png")
