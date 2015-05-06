@@ -85,7 +85,7 @@ So far, this has only introduced you to about a third of the functionality avail
 #### Function list
 #####`add_mono_time`
 Adds a monotonically increasing time column with units of decimal days to the time_series row data. Counts up from the start time.
-#####'build_col_data'
+#####`build_col_data`
 Builds `col_data` dictionary type attribute out of `row_data`. Use `col_data` as a dict.
 #####`clean`
 Removes rows where the specefied column has an invalid number or is outside the defined thresholds
