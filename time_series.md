@@ -83,3 +83,41 @@ Now we actually have three days in our `jul21` time series. And we are happy wit
 So far, this has only introduced you to about a third of the functionality available in the time_series module, but it should be enough to get you started. Consult the internal help docs and function list below to learn more!
 
 #### Function list
+#####`add_mono_time`
+Adds a monotonically increasing time column with units of decimal days to the time_series row data. Counts up from the start time.
+#####'build_col_data'
+Builds `col_data` dictionary type attribute out of `row_data`. Use `col_data` as a dict.
+#####`clean`
+Removes rows where the specefied column has an invalid number or is outside the defined thresholds
+#####`column_plot`
+plots a desired columns by header names, accepts custom formatting.
+#####`column_stats`
+takes statistics on specific column of data, including max, min, standard deviations, averages, etc.
+#####`define_time`
+converts time strings into datetime objects for standardized processing and handling
+#####`from_csv`
+builds time series data from simple reader of a delimited file, to use more complex data types, use the textio module
+#####`from_list`
+manually creates the time series data from an input list
+#####`from_tdo`
+the prefered method of building a `time_series` object, reads data from `dnppy.text_data` object
+#####`group_bins`
+sorts the `time_series` into time chunks by common bin_unit. each time chunk its its own `time_series` object
+#####`interogate`
+prints a quick summary of a time series and its subsets
+#####`interp_col`
+for input column, interpolates values to estimate value at input time.
+#####`make_subsets`
+splits the `time_series` into subsets, each of which is its own `time_series` object.
+#####`merge_cols`
+merges two columns together (by string concatenation) into a new column
+#####`normalize`
+used to normalize a column in the time series to a maximum of 1 and minimum of 0
+#####`rebuild`
+reconstructs the time_series from its constituent subsets
+#####`rename_header`
+simply renames a specific header and updates all data structures
+#####`subset_stats`
+creates a new `time_series` object which is built from the column statistics of this `time_series`'s subsets.
+#####`to_csv'
+writes this time_series to a csv file. Does not preserve subset information.
