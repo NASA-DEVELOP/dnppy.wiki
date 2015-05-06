@@ -10,20 +10,13 @@ The `modis` module has a function within it called `mosaic_modis`. Users can cal
                                         # mosiac_modis function
 ```
 
-similarly, some modules and classes can share names, such as the `time_series` module. These can be used with either of the following.
-
-```python
-    >>> from dnppy import time_series
-    >>> ts = time_series()
-```
-
-or, since the `time_series` class is actually within the `time_series` module,
+similarly, some modules and classes can share names, such as the `time_series` module. These can be used with
 
 ```python
     >>> from dnppy.time_series import time_series
     >>> ts = time_series()
 ```
 
-Both options above will work, and create variable with name `ts` as a `time_series` object, with all of the inherent methods and properties.
+Create variable with name `ts` as a `time_series` object, with all of the inherent methods and properties.
 
 You can explore the modules of dnppy right from the sidebar!
