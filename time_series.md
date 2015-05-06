@@ -82,7 +82,7 @@ This is much better, but now we decide that we don't just want july 21st, but al
 Now we actually have three days in our `jul21` time series. And we are happy with this.
 So far, this has only introduced you to about a third of the functionality available in the time_series module, but it should be enough to get you started. Consult the internal help docs and function list below to learn more!
 
-#### Function list
+#### Methods of `time_series` class
 #####`add_mono_time`
 Adds a monotonically increasing time column with units of decimal days to the time_series row data. Counts up from the start time.
 #####`build_col_data`
