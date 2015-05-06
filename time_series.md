@@ -24,8 +24,8 @@ To turn this tdo into a `time_series`, we can do
 ```python
     from dnppy.time_series import time_series    # import the time_series class
 
-    ts = time_series('weather_data')             # initialize a time series named "weather_data"
-    ts.from_tdo(tdo)                             # populate it with the contents of the tdo
+    ts = time_series('weather_data')             # name time series ts "weather_data"
+    ts.from_tdo(tdo)                             # use contents of the tdo
 
     print(ts.headers)                            # print the headers
     print(ts.row_data[0])                        # print the first row
@@ -34,11 +34,11 @@ We can see that similar headers and the same row data can be found in the `time_
 
 ```python
 
-    timecol = "YR--MODAHRMN"                        # identify the column with time information in it
-    fmt     = "%Y%m%d%H%M"                          # specify the format of strings in this column
+    timecol = "YR--MODAHRMN"                        # time data column header
+    fmt     = "%Y%m%d%H%M"                          # datetime format
     
-    ts.define_time(timecol, fmt)                    # converts text data into datetimes
-    ts.interogate()                                 # print a heads up summary of the time series
+    ts.define_time(timecol, fmt)                    # interpret strings as datetimes
+    ts.interogate()                                 # print a heads up summary
 ```
 As we can see above, we are telling the `time_series` object `ts` to execute its internal `define_time` method with arguments specifying which column contains the time information, and the `fmt` string to use to interpret it. This specific `fmt` string is used to read strings such as `201307180054`, of format YYYYMMDDHHMMSS. ([read more on datetime formatting syntax](https://docs.python.org/2/library/datetime.html#strftime-and-strptime-behavior))
 
