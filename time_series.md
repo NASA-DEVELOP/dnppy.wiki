@@ -6,4 +6,10 @@ Users with text data, or sequential raster images with identical spatial extents
 
 This use case below is an example of using weather data downloaded from [this NOAA website](http://gis.ncdc.noaa.gov/map/viewer/#app=cdo&cfg=cdo&theme=hourly&layers=1&node=gi). 
 
-Firstly, take a look at the format of this [test weather data](https://github.com/nasa/dnppy/blob/master/dnppy_install/time_series/test_data/weather_dat.txt), and take special note of the column labeled "YR--MODAHRMN".
+Firstly, take a look at the format of this [test weather data](https://github.com/nasa/dnppy/blob/master/dnppy_install/time_series/test_data/weather_dat.txt), and take special note of the column labeled `"YR--MODAHRMN"`. 
+
+The first two rows look like this
+```
+ USAF  WBAN YR--MODAHRMN DIR SPD GUS ...
+ 723095 93719 201307180054 ***   0 *** ...
+```
