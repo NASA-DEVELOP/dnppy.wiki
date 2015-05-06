@@ -1,12 +1,12 @@
 The `time_series` module is centered around the time_series class. One or more time_series objects should be central to any data analysis task that examines temporal relationships in datasets of raster or tabular format.
 
 #### Use cases
-
+###### time_series basics
 Users with text data, or sequential raster images with identical spatial extents may wish to perform time specific operations on that data set. A time_series object may be easily used to perform tasks like subsetting, plotting, sorting, taking statistics, interpolating between values, sanitizing data for bad entries, and more.
 
 This use case below is an example of using weather data downloaded from [this NOAA website](http://gis.ncdc.noaa.gov/map/viewer/#app=cdo&cfg=cdo&theme=hourly&layers=1&node=gi). Firstly, take a look at the format of this [test weather data](https://github.com/nasa/dnppy/blob/master/dnppy_install/time_series/test_data/weather_dat.txt), and take special note of the column labeled `"YR--MODAHRMN"` and the format of it. 
 
-We want to parse this weather data, and perform a variety of manipulations on it, but first we have to get it into python.
+We want to parse this weather data, and perform a variety of manipulations on it, but first we have to get it into python. To see how this is done, open up your preferred interpreter (IDLE by default) and retype this code step by step.
 
 ```python
     from dnppy import textio
@@ -42,3 +42,44 @@ We can see that similar headers and the same row data can be found in the `time_
 ```
 As we can see above, we are telling the `time_series` object `ts` to execute its internal `define_time` method with arguments specifying which column contains the time information, and the `fmt` string to use to interpret it. This specific `fmt` string is used to read strings such as `201307180054`, of format YYYYMMDDHHMMSS. ([read more on datetime formatting syntax](https://docs.python.org/2/library/datetime.html#strftime-and-strptime-behavior))
 
+Now we can do cool stuff, like split it into subsets.
+```python
+    ts.make_subsets("%d")     # subset the data into daily chunks
+    ts.interogate()           # print a heads up summary
+```
+As you can see from the report, there are now many "subsets" of this time series. Each of these subsets is actually its own `time_series` object! and all the same manipulations can be performed on them individually as can be performed on the whole series. Lets go ahead and do a quick plot of the temperature data in here.
+```python
+    ts.column_plot("TEMP")  # no frills plot of temperature
+```
+notice that we used the column name for temperature data from our weather file. This doesn't make very pretty plots, so if we want, we can rename parameters. Lets say july 21st is the most interesting day and we want to see temperature and dewpoint next to eachtother, but we also want our plot to be a little prettier.
+
+```python
+    ts.rename_header("TEMP","Temperature")          # give header better name
+    ts.rename_header("DEWP","Dewpoint")             # give header better name
+    
+    jul21 = ts["2013-07-21"]                        # pull out subset for july 21st
+    
+    jul21.column_plot(["Temperature","Dewpoint"],   # make plot with labels
+            title = "Temperature and Dewpoint",
+            xlabel = "Date and Time",
+            ylabel = "Degrees F")
+```
+
+This is much better, but now we decide that we don't just want july 21st, but also the days on either side of it. To do this, we can use an overlap_width in our subsetting command to make more of a moving window through this time series, centered around july 21st.
+
+```python
+    ts.make_subsets("%d", overlap_width = 1,       # re-subset with 1 day overlap width
+                    discard_old = True)            # discard the old subsets
+    
+    ts.interogate()                                # print a heads up summary
+    
+    jul21 = ts["2013-07-21"]                       # pull out the new july 21st subset
+    jul21.column_plot(["Temperature","Dewpoint"],  # plot the data again, save it this time
+            title = "Temperature and Dewpoint",
+            ylabel = "Degrees F",
+            save_path = "test.png")
+```
+Now we actually have three days in our `jul21` time series. And we are happy with this.
+So far, this has only introduced you to about a third of the functionality available in the time_series module, but it should be enough to get you started. Consult the internal help docs and function list below to learn more!
+
+#### Function list
