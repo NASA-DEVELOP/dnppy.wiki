@@ -4,7 +4,7 @@ The `convert` module contains functions designed to transform files from one for
 
 
 #### Function list
-* **`GCMO_NetCDF`**: Extracts time layers from a global climate model output netCDF layer
-* **`HDF`**: Extracts tifs from HDFs. Note that a MODIS specific HDF extractor can be found in the modis module.
-* **`TRMM_NetCDF`**: Converts TRMM NetCDFs to .tif
+**`GCMO_NetCDF`**: Extracts time layers from a global climate model output netCDF layer
+**`HDF`**: Extracts tifs from HDFs. Note that a MODIS specific HDF extractor can be found in the modis module.
+**`TRMM_NetCDF`**: Converts TRMM NetCDFs to .tif
 
