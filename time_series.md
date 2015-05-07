@@ -125,5 +125,5 @@ reconstructs the time_series from its constituent subsets
 simply renames a specific header and updates all data structures
 #####`subset_stats`
 creates a new `time_series` object which is built from the column statistics of this `time_series`'s subsets.
-#####`to_csv'
+#####`to_csv`
 writes this time_series to a csv file. Does not preserve subset information.
