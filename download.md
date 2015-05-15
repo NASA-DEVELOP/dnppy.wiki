@@ -2,6 +2,24 @@ The `download` module houses functions for query and retrieval of data from onli
 
 #### Use cases
 
+##### Fetching
+Automated download or "fetching" can be helpful for bulk data retrieval, or for enabling software to pull the most up to date data at runtime. This module has a few fetch functions for different NASA data platforms and products.
+As an example, the proper syntax for the `fetch_MODIS` function (writing to my desktop) is
+
+```python
+    from dnppy import download
+
+    product = "MYD11A1"                  # land surface temperature
+    version = "041"                      # version 041
+    tiles = ["h11v05", "h12v05"]         # two tiles of interest
+    outdir = r"C:\Users\jwely\Desktop"   # local path to save files
+    years = ['2015']                     # years of interest
+    j_days = range(0,90)                 # only first 90 days of 2015
+
+    download.fetch_MODIS(product, version, tiles, outdir, years, j_days)
+```
+
+
 
 #### Function list
 #####`download_filelist`
@@ -28,9 +46,9 @@ Fetches TRMM precipitation data via ftp
 Fetches landsat WELD data products from http server at http://e4ftl01.cr.usgs.gov/WELD
 
 #####`list_ftp`
-Low level function to list file contents of an ftp server address
+Low level function to list file contents of an ftp server address. Used by fetching functions.
 
 #####`list_http`
-Low level function to list file contents of an http server address
+Low level function to list file contents of an http server address. Used by fetching functions.
 
 
