@@ -1,6 +1,6 @@
 The `chunking` module is centered around two classes, `chunk`s and `chunk_bundle`s. These two objects work together to help users split raster computations into smaller parts to either A) process chunks sequentially to avoid RAM limitations by reducing the amount of data stored in memory B) reduce processing times by splitting computation between two or more threads to be executed simultaneously. This module is the first step to improving the scalability of any raster process.
 
-
+***
 #### Class list
 
 #####`chunk_bundle`
