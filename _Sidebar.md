@@ -2,7 +2,7 @@
 
 1. **[Home](https://github.com/nasa/dnppy/wiki)**  
 2. **[Development Strategy](https://github.com/nasa/dnppy/wiki/Development-Strategy)**  
-3. **[modules](https://github.com/nasa/dnppy/wiki/modules)** 
+3. **[Modules](https://github.com/nasa/dnppy/wiki/modules)** 
   - [core](https://github.com/nasa/dnppy/wiki/core)   
   - [convert](https://github.com/nasa/dnppy/wiki/convert)  
   - [chunking](https://github.com/nasa/dnppy/wiki/chunking)
@@ -13,3 +13,4 @@
   - [solar](https://github.com/nasa/dnppy/wiki/solar)  
   - [textio](https://github.com/nasa/dnppy/wiki/textio)  
   - [time_series](https://github.com/nasa/dnppy/wiki/time_series)
+4. **[Python Gotchas](https://github.com/nasa/dnppy/wiki/python_gotchas)
