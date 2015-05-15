@@ -5,7 +5,7 @@ The `modis` module has a function within it called `mosaic_modis`. Users can cal
 ```python
 >>> from dnppy import modis         # import the modis module from dnppy
 >>> modis.mosaic_modis(filelist)    # execute the mosaic_modis function
->>> help(modis)                     # print help summary for modis module
+>>> help(modis)                     # print list of functions in modis
 >>> help(modis.mosaic_modis)        # print detailed help for this function
 ```
 
