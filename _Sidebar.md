@@ -3,8 +3,10 @@
 1. **[Home](https://github.com/nasa/dnppy/wiki)**  
 2. **[Development Strategy](https://github.com/nasa/dnppy/wiki/Development-Strategy)**  
 3. **[Modules](https://github.com/nasa/dnppy/wiki/modules)** 
-  - [core](https://github.com/nasa/dnppy/wiki/core)   
-  - [convert](https://github.com/nasa/dnppy/wiki/convert)  
+  - [core](https://github.com/nasa/dnppy/wiki/core)
+    [functions](https://github.com/nasa/dnppy/wiki/core#function-list)
+  - [convert](https://github.com/nasa/dnppy/wiki/convert)
+    [functions](https://github.com/nasa/dnppy/wiki/convert#function-list)
   - [chunking](https://github.com/nasa/dnppy/wiki/chunking)
   - [download](https://github.com/nasa/dnppy/wiki/download)  
   - [landsat](https://github.com/nasa/dnppy/wiki/landsat)  
