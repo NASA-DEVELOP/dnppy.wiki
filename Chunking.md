@@ -4,7 +4,7 @@ The `chunking` module is centered around two classes, `chunk`s and `chunk_bundle
 #### Class list
 
 #####`chunk_bundle`
-The starting point for splitting a raster into multiple `chunk` objects and accessing those objects. Manages reading and writing of rasters to disk as well as separation into and reassembly of chunks.
+The starting point for splitting a raster into multiple `chunk` objects and accessing those objects. Manages reading and writing of rasters to disk as well as separation into and reassembly of chunks. Methods include `read` , `write`, and `ingest` to replace an existing chunk within the chunk bundle with new data.
 
 #####`chunk`
 An individual chunk object. It's attributes are simply a 'numpy array' of some raster slice, and an index by which it can be addressed and ordered amongst other `chunk` objects.
