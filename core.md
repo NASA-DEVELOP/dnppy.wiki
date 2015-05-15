@@ -17,7 +17,7 @@ Perhaps the function with the greatest utility in the core module is the `list_f
     filelist = core.list_files(recursive, directory, contains, not_contain)
 ```
 Note that both `contains` and `not_contain` may be either single strings, or lists of strings. This is a good way to filter down by NASA EOS product type, Landsat band index, or perhaps filter out some unwanted metadata files by file extension
-
+***
 #### Function list
 #####`create_outname`
 Quick function to generate unique output filenames for use in iterative functions
