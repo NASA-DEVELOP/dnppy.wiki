@@ -13,4 +13,4 @@
   - [solar](https://github.com/nasa/dnppy/wiki/solar)  
   - [textio](https://github.com/nasa/dnppy/wiki/textio)  
   - [time_series](https://github.com/nasa/dnppy/wiki/time_series)
-4. **[Python Gotchas](https://github.com/nasa/dnppy/wiki/python_gotchas)
+4. **[Python Gotchas](https://github.com/nasa/dnppy/wiki/python_gotchas)**
