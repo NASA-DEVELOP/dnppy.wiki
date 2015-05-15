@@ -1,6 +1,4 @@
 The `convert` module contains functions designed to transform files from one format to another. All functions in the `convert` module should allow one or more files to be input, to allow simple batch processing.
-***
-#### Use cases
 
 ***
 #### Function list
