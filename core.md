@@ -1,6 +1,6 @@
 The `core` module houses functions that assist in data formating, path manipulations, file naming, logical checks, etc for use in other functions within dnppy
 
-
+***
 #### Use cases
 
 ##### Listing files in a directory
