@@ -1,5 +1,5 @@
 The `download` module houses functions for query and retrieval of data from other places on the internet!
-
+***
 #### Use cases
 
 ##### Fetching
@@ -26,7 +26,7 @@ or, alternatively if we were just interested in downloading the entire year, we 
 ```
 
 
-
+***
 #### Function list
 #####`download_filelist`
 This function is used to download files from a text document containing a list of links, such as the one output from [NASA reverb echo](http://reverb.echo.nasa.gov/).
