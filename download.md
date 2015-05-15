@@ -19,6 +19,12 @@ As an example, the proper syntax for the `fetch_MODIS` function (writing to my d
     download.fetch_MODIS(product, version, tiles, outdir, years, j_days)
 ```
 
+or, alternatively if we were just interested in downloading the entire year, we could set j_days keywrod equal to false
+
+```python
+    download.fetch_MODIS(product, version, tiles, outdir, years, j_days = False)
+```
+
 
 
 #### Function list
