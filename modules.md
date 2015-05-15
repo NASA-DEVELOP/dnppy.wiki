@@ -16,6 +16,6 @@ similarly, some modules and classes can share names, such as the `time_series` m
 >>> ts = time_series()
 ```
 
-Create variable with name `ts` as a `time_series` object, with all of the inherent methods and properties.
+Creates variable with name `ts` as a `time_series` object, with all of the inherent methods and properties.
 
 You can explore the modules of dnppy right from the sidebar!
