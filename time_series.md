@@ -1,5 +1,5 @@
 The `time_series` module is centered around the time_series class. One or more time_series objects should be central to any data analysis task that examines temporal relationships in datasets of raster or tabular format. This module also houses the `rast_series` class, which is an extension of `time_series` for handling filepaths to raster data.
-
+***
 #### Use cases
 ##### time_series basics
 Users with text data, or sequential raster images with identical spatial extents may wish to perform time specific operations on that data set. A time_series object may be easily used to perform tasks like subsetting, plotting, sorting, taking statistics, interpolating between values, sanitizing data for bad entries, and more.
@@ -82,12 +82,14 @@ This is much better, but now we decide that we don't just want july 21st, but al
 Now we actually have three days in our `jul21` time series. And we are happy with this.
 So far, this has only introduced you to about a third of the functionality available in the time_series module, but it should be enough to get you started. Consult the internal help docs and function list below to learn more!
 
+***
 #### Class list
 #####`time_series`
 built to handle text data
 #####`rast_series`
 An extension of `time_series`, it has all the same methods with additional functions for performing time statistics on series of raster data.
 
+***
 #### Methods of `time_series` class
 #####`add_mono_time`
 Adds a monotonically increasing time column with units of decimal days to the time_series row data. Counts up from the start time.
