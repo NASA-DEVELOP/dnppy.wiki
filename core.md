@@ -3,6 +3,10 @@ The `core` module houses functions that assist in data formating, path manipulat
 
 #### Use cases
 
+##### Listing files in a directory
+Perhaps the function with the greatest utility in the core module is the `list_files` function, which can crawl through a directory, or entire tree of directories (recursive) and find files that match a certain criteria in a beginner friendly way. 
+
+
 
 #### Function list
 #####`create_outname`
