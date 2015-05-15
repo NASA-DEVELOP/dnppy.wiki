@@ -6,13 +6,13 @@ A large number of dnppy functions use filepaths as inputs, and users on Windows 
 ```python
 >>> filepath = "C:\Users\testuser\Desktop"
 >>> print filepath
-C:\Users     estuser
+"C:\Users     estuser"
 ```
 which has obviously interpreted our \t as a tab character, simply write
 
 ```python
 >>> filepath = r"C:\Users\testuser\Desktop"
 >>> print filepath
-C:\Users\testuser\Desktop
+"C:\Users\testuser\Desktop"
 ```
 ####
