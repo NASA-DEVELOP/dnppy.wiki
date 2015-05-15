@@ -1,4 +1,4 @@
-* ## Quick Start Menu
+## Quick Start Menu
 
 1. **[Home](https://github.com/nasa/dnppy/wiki)**  
 2. **[Development Strategy](https://github.com/nasa/dnppy/wiki/Development-Strategy)**  
