@@ -32,7 +32,7 @@ or, alternatively if we were just interested in downloading the entire year, we 
 This function is used to download files from a text document containing a list of links, such as the one output from [NASA reverb echo](http://reverb.echo.nasa.gov/).
 
 #####`download_url`
-Downloads just a single url
+Downloads just a single url. Supports http and ftp download protocols with authentication.
 
 #####`download_urls`
 Batch version of `download_url`
