@@ -21,8 +21,13 @@ For a simple example, lets just assume we want to go ahead and calculate everyth
     sc  = solar(lat, lon, datestamp, tz, fmt)
     sc.compute_all()
 ```
-The code above successfully updates `solar` instance `sc` to have all the attributes supported by the class, and prints a summary with descriptive variable names, values, and units. If the `datestamp` and `fmt` variables are unfamiliar to you, you can read more about python [datetime objects](https://docs.python.org/2/library/datetime.html#datetime-objects) and [how to create them from strings with fmt syntax.](https://docs.python.org/2/library/datetime.html#strftime-and-strptime-behavior)  
+The code above successfully updates `solar` instance `sc` to have all the attributes supported by the class, and prints a summary with descriptive variable names, values, and units. If the `datestamp` and `fmt` variables are unfamiliar to you, you can read more about python [datetime objects](https://docs.python.org/2/library/datetime.html#datetime-objects) and [how to create them from strings with fmt syntax.](https://docs.python.org/2/library/datetime.html#strftime-and-strptime-behavior).
 
+Lets say you aren't interested in anything except the solar elevation angle. After consulting `help(solar)` or the list below, we see there is a method called `get_elevation`, and decide to invoke that instead of `compute_all()` and save it  in a new variable called `solar_elevation`. 
+
+```python
+    solar_elevation = sc.get_elevation()         # invoke solar instance "sc" get_elevation method
+```
 ***
 
 #### Function list
