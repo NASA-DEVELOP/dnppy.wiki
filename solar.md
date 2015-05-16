@@ -6,7 +6,25 @@ A `solar` class object allows scalar or `numpy` array inputs for latitude and lo
 ***
 #### Use cases
 
+##### Compute all solar parameters
+For a simple example, lets just assume we want to go ahead and calculate everything. The inputs for all solar calculations come down to space and time. More specifically, latitude and longitude coordinates and a precise time in standard GMT. For the example below, we are going to use 2015-May-15th at exactly noon local time, in Hampton Virginia USA. Note that while observing daylight savings time, the east coast observes EDT, which is GMT-4, watch out for mistakes with time zones!
+
+```python
+    from dnppy import solar
+    
+    datestamp   = "20150515-120000"     # date stamp
+    fmt         = "%Y%m%d-%H%M%S"       # datestamp format
+    tz          = -4                    # timezone (GMT/UTC) offset
+    lat = 37                            # lat (N positive)
+    lon = -76.4                         # lon (E positive)
+    
+    sc  = solar(lat, lon, datestamp, tz, fmt)
+    sc.compute_all()
+```
+The code above successfully updates `solar` instance `sc` to have all the attributes supported by the class, and prints a summary with descriptive variable names, values, and units. If the `datestamp` and `fmt` variables are unfamiliar to you, you can read more about python [datetime objects](https://docs.python.org/2/library/datetime.html#datetime-objects) and [how to create them from strings with fmt syntax.](https://docs.python.org/2/library/datetime.html#strftime-and-strptime-behavior)  
+
 ***
+
 #### Function list
 All functions return values associated with the specific input set of latitude, longitude and longitude on earth and date-time.
 
@@ -93,4 +111,3 @@ returns solar zenith angle
 
 #####`summarize`
 prints attribute list and corresponding values of solar instance
-
