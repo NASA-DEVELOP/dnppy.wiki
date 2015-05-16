@@ -1,4 +1,4 @@
-The `solar` module contains just one class definition, with many associated methods to perform a plethora of calculations based around the sun-earth relationship. It replicates the functionality of the NOAA calculator found here: [http://www.esrl.noaa.gov/gmd/grad/solcalc/calcdetails.html]
+The `solar` module contains just one class definition, with many associated methods to perform a plethora of calculations based around the sun-earth relationship. It replicates the functionality of the NOAA calculator found [here](http://www.esrl.noaa.gov/gmd/grad/solcalc/calcdetails.html)
 Each method may be run independently as the user wishes, as each method will automatically invoke any other calculations that must be performed first.
 
 
