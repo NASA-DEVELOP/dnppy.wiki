@@ -7,3 +7,89 @@ A `solar` class object allows scalar or `numpy` array inputs for latitude and lo
 
 ***
 #### Function list
+All functions return values associated with the specific input set of latitude, longitude and longitude on earth and date-time.
+
+#####`compute_all`
+computes and prints ALL supported attributes of this solar instance, executing all methods. (a bit slow)
+
+#####`get_app_long`
+returns the apparent longitude of the sun
+
+#####`get_azimuth`
+returns the solar azimuth angle
+
+#####`get_declination`
+returns the solar declination angle
+
+#####`get_earth_distance`
+returns the distance between the sun and earth
+
+#####`get_earth_eccent`
+returns the precise eccentricity of earths orbit
+
+#####`get_elevation`
+returns solar elevation angle at reference datetime
+
+#####`get_equation_of_time`
+returns the equation of time in minutes
+
+#####`get_geomean_anom`
+returns the geometric mean anomaly of the sun
+
+#####`get_geomean_long`
+returns the geometric mean longitude of the sun
+
+#####`get_hour_angle`
+returns the hour angle
+
+#####`get_hour_angle_sunrise`
+returns the hour angle at sunrise on same day as input time
+
+#####`get_inc_irradiance`
+returns the actual incident solar irradiance
+
+#####`get_norm_irradiance`
+returns the incoming solar energy in w/m^2 to a surface normal to the sun
+
+#####`get_oblique_corr`
+returns oblique correction
+
+#####`get_oblique_mean_elip`
+returns the oblique mean eliptic of earth orbit
+
+#####`get_rad_vector`
+returns incident radiation vector to surface (AUs)
+
+#####`get_right_ascension`
+returns the suns right ascension angle
+
+#####`get_solar_noon`
+returns solar noon time (in LST)
+
+#####`get_sun_eq_of_center`
+returns the suns equation of center
+
+#####`get_sunlight`
+returns total amount of daily sunlight at input time in units of fractional days
+
+#####`get_sunrise`
+returns local time of sunrise on day of input time
+
+#####`get_sunset`
+returns local time of sunset on day of input time
+
+#####`get_true_anom`
+returns true anomaly of the sun
+
+#####`get_true_long`
+returns true longitude of the sun
+
+#####`get_true_solar`
+returns true solar time at input time
+
+#####`get_zenith`
+returns solar zenith angle
+
+#####`summarize`
+prints attribute list and corresponding values of solar instance
+
