@@ -38,7 +38,7 @@ Once you master datetime objects, you will probably want to use them all the tim
     sc.compute_all()
 ```
 
-Lets say you aren't interested in anything except the solar elevation angle. After consulting `help(solar)` or the list below, we see there is a method called `get_elevation`, and decide to invoke that instead of `compute_all()` and save it  in a new variable called `solar_elevation`. 
+Lets say you aren't interested in anything except the solar elevation angle. After consulting `help(solar)` or the function list below, we see there is a method called `get_elevation`, and decide to invoke that instead of `compute_all()` and save it  in a new variable called `solar_elevation`. 
 
 ```python
     solar_elevation = sc.get_elevation()  # invoke method of solar instance "sc"
