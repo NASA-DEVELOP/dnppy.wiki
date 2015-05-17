@@ -84,9 +84,9 @@ So far, this has only introduced you to about a third of the functionality avail
 
 ***
 #### Class list
-#####`time_series`
+#####[`time_series`](https://github.com/nasa/dnppy/wiki/time_series#methods-of-time_series-class)
 built to handle text data
-#####`rast_series`
+#####[`rast_series`](https://github.com/nasa/dnppy/wiki/time_series#methods-of-rast_series-class)
 An extension of `time_series`, it has all the same methods with additional functions for performing time statistics on series of raster data.
 
 ***
@@ -142,5 +142,4 @@ Used to fill the `rast_series` with filepaths to raster data and interpret their
 
 #####`series_stats`
 Applies the `dnppy.raster.many_stats()` function to each of the lowest level subsets of a rast_series instance to perform analysis. See that function for more help.
-
 
