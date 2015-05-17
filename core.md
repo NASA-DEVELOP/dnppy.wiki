@@ -20,7 +20,7 @@ Note that both `contains` and `not_contain` may be either single strings, or lis
 ***
 #### Function list
 #####`create_outname`
-Quick function to generate unique output filenames for use in iterative functions
+Quick function to generate unique output filenames for use in iterative functions. Use of the `create_outname` function is highly encouraged in new batch processing tools that create many output files from many input files.
 #####`list_files`
 Simple file searching function with "contains" and "does not contain" parameters
 #####`check_module`
