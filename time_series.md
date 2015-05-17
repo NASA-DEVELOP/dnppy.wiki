@@ -129,3 +129,18 @@ simply renames a specific header and updates all data structures
 creates a new `time_series` object which is built from the column statistics of this `time_series`'s subsets.
 #####`to_csv`
 writes this time_series to a csv file. Does not preserve subset information.
+
+*** 
+#### Methods of `rast_series` class
+Since this class is an extension of the time_series class, it has all the same methods with a few extras added in for handling time series raster data.
+
+#####`from_directory`
+Automatically populates the raster series with files in a directory and passes that list of rasters to the `from_rastlist` method. Users could achieve the same effect by using the `core.list_files` function with greater control.
+
+#####`from_rastlist`
+Used to fill the `rast_series` with filepaths to raster data and interpret their filenames to assign each a datetime object. It does this in almost the same way as `time_series` objects, with the added feature of a `fmt_unmask` variable to isolate parts of the filename with date-time information in it from the unwanted characters. See `help(rast_series.from_rastlist)` to learn more.
+
+#####`series_stats`
+Applies the `dnppy.raster.many_stats()` function to each of the lowest level subsets of a rast_series instance to perform analysis. See that function for more help.
+
+
