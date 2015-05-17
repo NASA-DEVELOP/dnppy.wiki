@@ -12,18 +12,31 @@ For a simple example, lets just assume we want to go ahead and calculate everyth
 ```python
     from dnppy import solar
     
+    lat         = 37                    # lat (N positive)
+    lon         = -76.4                 # lon (E positive)
     datestamp   = "20150515-120000"     # date stamp
     fmt         = "%Y%m%d-%H%M%S"       # datestamp format
     tz          = -4                    # timezone (GMT/UTC) offset
-    lat = 37                            # lat (N positive)
-    lon = -76.4                         # lon (E positive)
-    
+
     sc  = solar(lat, lon, datestamp, tz, fmt)
     sc.compute_all()
 ```
 The code above successfully updates `solar` instance `sc` to have all the attributes supported by the class, and prints a summary with descriptive variable names, values, and units. If the `datestamp` and `fmt` variables are unfamiliar to you, you can read more about python [datetime objects](https://docs.python.org/2/library/datetime.html#datetime-objects) and [how to create them from strings with fmt syntax](https://docs.python.org/2/library/datetime.html#strftime-and-strptime-behavior). 
 
-Once you master datetime objects, you will probably want to use them all the time (they are pretty great). Fortunately, you can simply input a datetime object in place of the `datestamp` variable in the code above, and omit the `fmt` variable entirely.
+Once you master datetime objects, you will probably want to use them all the time (they are pretty great). Fortunately, you can simply input a datetime object in place of the `datestamp` variable in the code above, and omit the `fmt` variable entirely, such as:
+
+```python
+    from dnppy import solar
+    from datetime import datetime
+
+    lat     = 37
+    lon     = -76.4 
+    dt_obj  = datetime(2015,5,15,12,0,0)
+    tz      = -4 
+
+    sc  = solar(lat, lon, dt_obj, tz)
+    sc.compute_all()
+```
 
 Lets say you aren't interested in anything except the solar elevation angle. After consulting `help(solar)` or the list below, we see there is a method called `get_elevation`, and decide to invoke that instead of `compute_all()` and save it  in a new variable called `solar_elevation`. 
 
