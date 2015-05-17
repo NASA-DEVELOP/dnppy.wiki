@@ -28,6 +28,8 @@ Lets say you aren't interested in anything except the solar elevation angle. Aft
 ```python
     solar_elevation = sc.get_elevation()  # invoke method of solar instance "sc"
 ```
+
+That's it! you can get any available attribute of a solar instance in exactly the same way!
 ***
 
 #### Function list
