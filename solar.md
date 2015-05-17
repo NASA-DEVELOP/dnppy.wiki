@@ -4,7 +4,7 @@ The `solar` module contains just one class definition, with many associated meth
 A `solar` class object allows scalar or `numpy` array inputs for latitude and longitude values for per-pixel computation and improved accuracy when scene-center calculations are insufficient. The `solar` class is not yet capable of ingesting digital elevation models to calculate slope and aspect dependent parameters, but it is a planned addition.
 
 ***
-#### Use cases
+#### Examples
 
 ##### Compute all solar parameters
 For a simple example, lets just assume we want to go ahead and calculate everything. The inputs for all solar calculations come down to space and time. More specifically, latitude and longitude coordinates and a precise time in standard GMT. For the example below, we are going to use 2015-May-15th at exactly noon local time, in Hampton Virginia USA. Note that while observing daylight savings time, the east coast observes EDT, which is GMT-4, watch out for mistakes with time zones!
