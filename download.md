@@ -1,6 +1,6 @@
 The `download` module houses functions for query and retrieval of data from other places on the internet!
 ***
-#### Use cases
+#### Examples
 
 ##### Fetching
 Automated download or "fetching" can be helpful for bulk data retrieval, or for enabling software to pull the most up to date data at runtime. This module has a few fetch functions for different NASA data platforms and products.
