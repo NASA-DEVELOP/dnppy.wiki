@@ -1,4 +1,4 @@
-The `core` module houses functions that assist in data formating, path manipulations, file naming, logical checks, etc for use in other functions within dnppy
+The `core` module houses functions that assist in data formating, input sanitation, path manipulations, file naming, logical checks, etc for use in other functions within dnppy
 
 ***
 #### Use cases
