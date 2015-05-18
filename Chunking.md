@@ -1,5 +1,19 @@
-The `chunking` module is centered around two classes, `chunk`s and `chunk_bundle`s. These two objects work together to help users split raster computations into smaller parts to either A) process chunks sequentially to avoid RAM limitations by reducing the amount of data stored in memory B) reduce processing times by splitting computation between two or more threads to be executed simultaneously. This module is the first step to improving the scalability of any raster process.
+The `chunking` module is centered around two classes, `chunk`s and `chunk_bundle`s. These two objects work together to help users split raster computations into smaller parts to either A) process chunks sequentially to avoid RAM limitations by reducing the amount of data stored in memory B) reduce processing times by splitting computation between two or more threads to be executed simultaneously. For programmers, this module is the first step to improving the scalability of any raster process or function. 
 
+#### Examples
+
+##### Usage
+The most probable usage of the `chunking` module will be to perform some manipulation on large image data sets involving at least one input raster, and at least one output raster. A simple scenario should start with two `chunk_bundle` instances.
+
+```python
+     from dnppy.chunking import chunk_bundle
+
+     n_chunks  = 5
+     in_rast   = chunk_bundle( in_filepath, n_chunks)
+     out_rast  = chunk_bundle( out_filepath, n_chunks)
+
+     in_rast.read()
+```
 ***
 #### Class list
 
