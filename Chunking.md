@@ -14,7 +14,19 @@ The most probable usage of the `chunking` module will be to perform some manipul
 
      in_rast.read()
 ```
-In the code above, `in_filepath` should point to an existing file, but `out_filepath` does not yet need to exist, as it will be created at that location when we invoke `write()`.
+In the code above, `in_filepath` should point to an existing file, but `out_filepath` does not yet need to exist, as it will be created at that location when we invoke `write()`. The next step is to perform the raster manipulations sequentially.
+
+```python
+    for in_chunk in in_rast:
+
+        # create each out_chunk as some function of in_chunk
+        out_chunk = in_chunk
+        
+        out_rast.ingest(out_chunk)
+
+    out_rast.write()
+```
+
 ***
 #### Class list
 
