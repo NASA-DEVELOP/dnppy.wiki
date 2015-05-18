@@ -2,6 +2,12 @@ Two satellites, Terra and Aqua, are home to a MODIS sensor, which has produced a
 ***
 #### Examples
 
+##### Robust extracting and mosaicing
+
+```python
+example here
+```
+
 ***
 #### Function list
 
