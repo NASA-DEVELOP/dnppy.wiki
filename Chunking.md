@@ -3,7 +3,7 @@ The `chunking` module is centered around two classes, `chunk`s and `chunk_bundle
 #### Examples
 
 ##### Usage
-The most probable usage of the `chunking` module will be to perform some manipulation on large image data sets involving at least one input raster, and at least one output raster. A simple scenario should start with two `chunk_bundle` instances.
+The most probable usage of the `chunking` module will be to perform some manipulation on large image data sets involving at least one input raster, and at least one output raster. A simple scenario should start with two `chunk_bundle` instances, one for input and one for output.
 
 ```python
      from dnppy.chunking import chunk_bundle
@@ -14,6 +14,7 @@ The most probable usage of the `chunking` module will be to perform some manipul
 
      in_rast.read()
 ```
+In the code above, `in_filepath` should point to an existing file, but `out_filepath` does not yet need to exist, as it will be created at that location when we invoke `write()`.
 ***
 #### Class list
 
