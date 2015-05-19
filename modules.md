@@ -16,13 +16,14 @@ The `modis` module has a function within it called `mosaic_modis`. Users can cal
 similarly, some modules and classes can share names, such as the `time_series` module. These can be used with
 
 ```python
->>> from dnppy.time_series import time_series
->>> ts = time_series()
+>>> from dnppy import time_series    # imports time_series module
+>>> ts = time_series.time_series()   # creates time_series class isntance
 ```
-Creates variable with name `ts` as a `time_series` object, with all of the inherent methods and properties.
+Creates variable with name `ts` as a `time_series` object, with all of the inherent methods and properties. 
 
 ```python
 >>> from dnppy.time_series import rast_series
 >>> rs = rast_series()
+```
 
 You can explore the modules of dnppy right from the sidebar, and browse each ones functions and classes to get a better idea what might be useful to you.
