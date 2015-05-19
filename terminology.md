@@ -1,4 +1,4 @@
-This wiki strives to use the correct terminology in every case, but sometimes that terminology can be a bit confusing for beginners. This page is to rectify that confusion by clarifying commonly used words with a "plain English" approach. 
+This wiki strives to use the correct terminology in every explanation, but sometimes that terminology can be a bit confusing for beginners. This page is to rectify that confusion by clarifying commonly used words with a "plain English" approach. 
 
 ***
 
