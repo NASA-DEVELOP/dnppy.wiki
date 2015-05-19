@@ -4,9 +4,19 @@ Two satellites, Terra and Aqua, are home to a MODIS sensor, which has produced a
 
 ##### Robust extracting and mosaicing
 
+This example is written to be a type of follow on to the "Fetching MODIS" example on the [download module page](https://github.com/nasa/dnppy/wiki/download). So lets assume we have a directory of some MODIS hdf files and you have had some time to fiddle with one or two in arcmap to know which layers you want, but you'd like to quickly extract all the same layers from your directory full of hdfs.
 ```python
-example here
+    from dnppy import modis
+
+    indir  = "C:\Users\jwely\test"      # input directory
+    layers = [3]                        # MOD11A1 fractional snow cover product
+    lnames = ["FracSnowCover"]          # how we want to name this layer
+    outdir = "C:\Users\jwely\test_tifs" # directory to place output tifs.
+
+    modis.extract_from_hdf(indir, layers, lnames, outdir)
 ```
+
+The `indir` input could be a file list, but to allow simple batching, most functions in `dnppy` will accept a folder as an input and automatically generate a list of all files in that folder. If you want to exercise more control over which files are placed into the function, you can call the `core.list_files()` function yourself and filter it down. In this case though, we are ok with simply running the operation on the whole directory. The `layers` and `lnames` inputs may be lists in case you want to extract multiple layers. The `outdir` input may also be left blank, in which case files will simply be saved in the same directory as the input hdfs.
 
 ***
 #### Function list
