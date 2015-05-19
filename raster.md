@@ -20,8 +20,8 @@ A more specialized function for calculating "degree_days" as a function of minim
 #####`degree_days_accum`
 A more specialized function for accumulating values in a list of raster images (presumably degree_days). Can create output rasters for the index at which critical values are reached.
 
-#####`enf_rastlist
-Simple function to input a list of files, and remove any entry that does not lead to a real file with a raster extension. Good input sanitizing function.
+#####`enf_rastlist`
+Simple function to input a list of files, and remove any entry that does not lead to a real file with a raster extension. Good input sanitizing function that is used in other raster functions to avoid errors.
 
 #####`from_numpy`
 One of the workhorse functions of the `raster` module. This function inputs a numpy array and a metadata object as output from the `raster.to_numpy` function.
