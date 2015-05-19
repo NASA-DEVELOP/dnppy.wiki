@@ -1,7 +1,7 @@
 The `time_series` module is centered around the `time_series` class. One or more `time_series` objects should be central to any data analysis task that examines temporal relationships in data sets of raster or tabular format. This module also houses the `rast_series` class, which is an extension of `time_series` for handling filepaths to raster data.
 ***
 #### Examples
-#### `time_series` basics
+##### `time_series` basics
 Users with text data, or sequential raster images with identical spatial extents may wish to perform time specific operations on that data set. A time_series object may be easily used to perform tasks like subsetting, plotting, sorting, taking statistics, interpolating between values, sanitizing data for bad entries, and more.
 
 This use case below is an example of using weather data downloaded from [this NOAA website](http://gis.ncdc.noaa.gov/map/viewer/#app=cdo&cfg=cdo&theme=hourly&layers=1&node=gi). Firstly, take a look at the format of this [test weather data](https://github.com/nasa/dnppy/blob/master/dnppy_install/time_series/test_data/weather_dat.txt), and take special note of the column labeled `"YR--MODAHRMN"` and the format of it. 
@@ -82,7 +82,8 @@ This is much better, but now we decide that we don't just want july 21st, but al
 Now we actually have three days in our `jul21` time series. And we are happy with this.
 So far, this has only introduced you to about a third of the functionality available in the time_series module, but it should be enough to get you started. Consult the internal help docs and function list below to learn more!
 
-#### `rast_series` basics
+***
+##### `rast_series` basics
 
 There are some cool functions in the `raster` module that are tailored to time series type raster images, and the `rast_series` class is a type of container to manage your raster data and pass it into more complex raster functions.
 
