@@ -8,10 +8,10 @@ This example is written to be a type of follow on to the "Fetching MODIS" exampl
 ```python
     from dnppy import modis
 
-    indir  = "C:\Users\jwely\test"      # input directory
-    layers = [3]                        # MOD11A1 fractional snow cover index
-    lnames = ["FracSnowCover"]          # how we want to name this layer
-    tifdir = "C:\Users\jwely\test_tifs" # directory to place output tifs.
+    indir  = r"C:\Users\jwely\test"      # input directory
+    layers = [3]                         # MOD11A1 fractional snow cover index
+    lnames = ["FracSnowCover"]           # how we want to name this layer
+    tifdir = r"C:\Users\jwely\test_tifs" # directory to place output tifs.
 
     modis.extract_from_hdf(indir, layers, lnames, tifdir)
 ```
@@ -21,12 +21,12 @@ The `indir` input could be a file list, but to allow simple batching, most funct
 Next, we can mosaic very easily with 
 ```python
 
-    mosaicdir = "C:\Users\jwely\mosaics" # directory to place MODIS mosaics
+    mosaicdir = r"C:\Users\jwely\mosaics"  # directory to place MODIS mosaics
     
     modis.mosaic(mosaicdir)
 ```
 
-And thats it! the mosiac function has a lot more optional inputs that a user may wish to use, but consulting help(modis.mosaic) is the best way to get all those details.  
+And thats it! You will notice it prints a summary of the different types of MODIS data it found to mosaic, including tiles, years, days, products, and suffixes (such as those generated during extraction). The mosiac function has a lot more optional inputs that a user may wish to use, but consulting help(modis.mosaic) is the best way to get all those details.  
 
 ***
 #### Function list
