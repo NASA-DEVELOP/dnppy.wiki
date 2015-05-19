@@ -21,9 +21,4 @@ similarly, some modules and classes can share names, such as the `time_series` m
 ```
 Creates variable with name `ts` as a `time_series` object, with all of the inherent methods and properties. 
 
-```python
->>> from dnppy.time_series import rast_series
->>> rs = rast_series()
-```
-
 You can explore the modules of dnppy right from the sidebar, and browse each ones functions and classes to get a better idea what might be useful to you.
