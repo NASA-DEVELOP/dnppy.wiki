@@ -16,5 +16,5 @@ which has obviously interpreted our \t as a tab character, simply write
 "C:\Users\testuser\Desktop"
 ```
 
-This lower case r out front tells python to interpret the string as "raw" without special considerations.
+This lower case "r" out front tells python to interpret the string as "raw" without special considerations.
 ####
