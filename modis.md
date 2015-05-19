@@ -11,14 +11,22 @@ This example is written to be a type of follow on to the "Fetching MODIS" exampl
     indir  = "C:\Users\jwely\test"      # input directory
     layers = [3]                        # MOD11A1 fractional snow cover index
     lnames = ["FracSnowCover"]          # how we want to name this layer
-    outdir = "C:\Users\jwely\test_tifs" # directory to place output tifs.
+    tifdir = "C:\Users\jwely\test_tifs" # directory to place output tifs.
 
-    modis.extract_from_hdf(indir, layers, lnames, outdir)
+    modis.extract_from_hdf(indir, layers, lnames, tifdir)
 ```
 
-The `indir` input could be a file list, but to allow simple batching, most functions in `dnppy` will accept a folder as an input and automatically generate a list of all files in that folder. If you want to exercise more control over which files are placed into the function, you can call the `core.list_files()` function yourself and filter it down. In this case though, we are ok with simply running the operation on the whole directory. The `layers` and `lnames` inputs will depend on the specific MODIS product you are using, and both may be lists in case you want to extract multiple layers. The `outdir` input may also be left blank, in which case files will simply be saved in the same directory as the input hdfs.
+The `indir` input could be a file list, but to allow simple batching, most functions in `dnppy` will accept a folder as an input and automatically generate a list of all files in that folder. If you want to exercise more control over which files are placed into the function, you can call the `core.list_files()` function yourself and filter it down. In this case though, we are ok with simply running the operation on the whole directory. The `layers` and `lnames` inputs will depend on the specific MODIS product you are using, and both may be lists in case you want to extract multiple layers. The `tifdir` input may also be left blank, in which case files will simply be saved in the same directory as the input hdfs.
 
 Next, we can mosaic very easily with 
+```python
+
+    mosaicdir = "C:\Users\jwely\mosaics" # directory to place MODIS mosaics
+    
+    modis.mosaic(mosaicdir)
+```
+
+And thats it! the mosiac function has a lot more optional inputs that a user may wish to use, but consulting help(modis.mosaic) is the best way to get all those details.  
 
 ***
 #### Function list
