@@ -44,7 +44,10 @@ class fruit_class:
         return
 ```
 ***
+#### Python Keywords
+Python keywords are all the short little words that have special meaning to python. These words can not be turned into variable names, as they are already reserved for the very specific function they serve in python. Keywords include things like "if, and, import, return, pass, def, class" and several others. [This tutorial](http://zetcode.com/lang/python/keywords/) has some really great examples on each keyword and how they are used.
+***
+#### Python Keyword Arguments
 
-
-
+Keyword arguments are like local version of python keywords, they have a very special meaning, but ONLY within a specific function or class.
     
