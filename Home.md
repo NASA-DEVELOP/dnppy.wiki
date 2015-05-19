@@ -1,6 +1,8 @@
 ### Welcome to the dnppy wiki!
 Teams in the DEVELOP program increasingly find themselves using some level of programming to manipulate project data. Most of the time, this data manipulation is performed in Python. The DEVELOP Python package, referred to as “dnppy” (pronounced "done-py" as it uses Python to get the job done) was created to improve institutional knowledge retention, open the DEVELOP toolkit for public contributions and use, represent DEVELOP in the public domain, and put more power in the hands of new participants the first day the walk into the program. It is a social media, programming capacity building, and educational endeavor.
 
+It is a collection of functions and classes that can be used in a building-block like approach to create geoprocessing scripts. [see terminology](https://github.com/nasa/dnppy/wiki/terminology). 
+
 For more information about the NASA DEVELOP program and the projects teams conduct 
 utilizing NASA Earth Observation Data for society please visit: http://develop.larc.nasa.gov/
 
@@ -17,7 +19,7 @@ For example, a user wishing to better understand the `project_resamp` function i
 
 This method ensures users always have access the the most up to date help documentation, enforces a good internal documentation standard for new code, and is identical to the method with which users can find help documentation on all other python libraries.
 
-Users wishing to use dnppy with little to no programming background are encouraged to check out some of the external resources, starting with this convincing [news article](http://www.thehelloworldprogram.com/python/why-python-should-be-the-first-programming-language-you-learn/), and our list of [Python Gotchas](https://github.com/nasa/dnppy/wiki/python-gotchas)
+Users wishing to use dnppy with little to no programming background are encouraged to check out some of the external resources, starting with this convincing [news article](http://www.thehelloworldprogram.com/python/why-python-should-be-the-first-programming-language-you-learn/), our list of [Python Gotchas](https://github.com/nasa/dnppy/wiki/python-gotchas), and our list of [terminology](https://github.com/nasa/dnppy/wiki/terminology).
 
 * https://wiki.python.org/moin/BeginnersGuide
 * http://www.codecademy.com/tracks/python
