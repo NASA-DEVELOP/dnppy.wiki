@@ -15,4 +15,34 @@ A function *does* something, and typically has inputs and outputs. A class *is* 
   print watermelon.ripeness       # view ripeness attribute of watermelon
 ```
 
+And function, class, and method definitions would look something like this.
+```python
+
+# a function
+def a_function(inputs):
+    """ does something to these inputs to return these outputs """
+    # do something
+    return output
+
+# a class declaration
+class fruit_class:
+
+    # A "magic" method, that creates the fruit_class instance
+    def __init__(self, name, size, weight, price):
+       """ dictates the initial attributes and arguments of the class """ 
+        
+       self.name     = name
+       self.size     = size
+       self.weight   = weight
+       self.price    = price
+       self.ripeness = 0
+
+    # method
+    def ripen(self, time):
+        """  adds time to fruits ripeness value """
+        self.ripeness = self.ripeness + time
+        return
+```
+
+
     
