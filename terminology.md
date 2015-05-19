@@ -6,7 +6,7 @@ Python keywords are all the short little words that have special meaning to pyth
 ***
 #### Python Keyword Arguments
 
-Keyword arguments are like local version of python keywords, they have a very special meaning, but ONLY within a specific function or class.
+Keyword arguments are like local versions of python keywords, they have a very special meaning, but ONLY within a specific function or class.
    
 ***
 #### Functions, Classes, Methods and Objects
