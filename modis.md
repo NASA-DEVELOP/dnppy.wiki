@@ -4,7 +4,7 @@ Two satellites, Terra and Aqua, are home to a MODIS sensor, which has produced a
 
 ##### Robust extracting and mosaicing
 
-This example is written to be a type of follow on to the Fetching MODIS example on the [download module page](https://github.com/nasa/dnppy/wiki/download). So lets assume we have a directory of some MODIS hdf files and you have had some time to fiddle with one or two in arcmap to know which layers you want, but you'd like to quickly extract all the same layers from your directory full of hdfs.
+This example is written to be a type a follow on to the Fetching MODIS example on the [download module page](https://github.com/nasa/dnppy/wiki/download) so that users wishing to follow along precisely may easily get example data to work with. So lets assume we have a directory of some MODIS hdf files and you have had some time to fiddle with one or two in arcmap to know which layers you want, but you'd like to quickly extract all the same layers from your directory full of hdfs.
 ```python
     from dnppy import modis
 
