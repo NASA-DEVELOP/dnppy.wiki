@@ -5,12 +5,12 @@ A function *does* something, and typically has inputs and outputs. A class *is* 
 
 ```python
     
-    output     = a_function(input)        # function
-    watermelon = fruit_class(arguments)   # creates a specific instance of a class
-    watermelon.ripen(arguments)           # invokes a method defined by fruit_class on watermelon
+  output     = a_function(input)       # function
+  watermelon = fruit_class(arguments)  # creates a specific instance of a class
+  watermelon.ripen(arguments)          # invokes ripen method on watermelon
 
-    print watermelon.size                 # view the size attribute of watermelon
-    print watermelon.ripeness             # view the ripeness attribute of watermelon
+  print watermelon.size                # view the size attribute of watermelon
+  print watermelon.ripeness            # view the ripeness attribute of watermelon
 ```
 
     
