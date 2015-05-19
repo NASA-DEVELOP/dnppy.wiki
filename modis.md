@@ -4,7 +4,7 @@ Two satellites, Terra and Aqua, are home to a MODIS sensor, which has produced a
 
 ##### Robust extracting and mosaicing
 
-This example is written to be a type of follow on to the "Fetching MODIS" example on the [download module page](https://github.com/nasa/dnppy/wiki/download). So lets assume we have a directory of some MODIS hdf files and you have had some time to fiddle with one or two in arcmap to know which layers you want, but you'd like to quickly extract all the same layers from your directory full of hdfs.
+This example is written to be a type of follow on to the [Fetching MODIS](https://github.com/nasa/dnppy/wiki/download#fetching-modis) example on the [download module page](https://github.com/nasa/dnppy/wiki/download). So lets assume we have a directory of some MODIS hdf files and you have had some time to fiddle with one or two in arcmap to know which layers you want, but you'd like to quickly extract all the same layers from your directory full of hdfs.
 ```python
     from dnppy import modis
 
@@ -27,6 +27,8 @@ Next, we can mosaic very easily with
 ```
 
 And thats it! You will notice it prints a summary of the different types of MODIS data it found to mosaic, including tiles, years, days, products, and suffixes (such as those generated during extraction). The mosiac function has a lot more optional inputs that a user may wish to use, but consulting help(modis.mosaic) is the best way to get all those details.  
+
+The `rast_series` example will continue in the theme of this example MODIS dataset.
 
 ***
 #### Function list
