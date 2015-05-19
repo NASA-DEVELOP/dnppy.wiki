@@ -18,6 +18,8 @@ This example is written to be a type of follow on to the "Fetching MODIS" exampl
 
 The `indir` input could be a file list, but to allow simple batching, most functions in `dnppy` will accept a folder as an input and automatically generate a list of all files in that folder. If you want to exercise more control over which files are placed into the function, you can call the `core.list_files()` function yourself and filter it down. In this case though, we are ok with simply running the operation on the whole directory. The `layers` and `lnames` inputs will depend on the specific MODIS product you are using, and both may be lists in case you want to extract multiple layers. The `outdir` input may also be left blank, in which case files will simply be saved in the same directory as the input hdfs.
 
+Next, we can mosaic very easily with 
+
 ***
 #### Function list
 
@@ -25,7 +27,7 @@ The `indir` input could be a file list, but to allow simple batching, most funct
 Defines one or many raster image(s) as having all properties of the MODIS sinusoidal projection. Allows commercial software to properly interpret this projection type.
 
 #####`extract_from_hdf`
-Extracts individual tiffs from MODIS hdf layers, and allows custom naming. Automatically invokes `define_projection` on each output tiff.
+Extracts individual tiffs from MODIS hdf layers with the `arcpy.ExtractSubdataset_Management` tool, and allows custom naming. Automatically invokes `define_projection` on each output MODIS tif.
 
 #####`mosaic`
 Robust method for creating mosaics from MODIS data. This function can handle a filelist containing any number of MODIS layers and products from any number of years and days, and will reliably find all raster combinations that differ only by tile, and mosaic those tiles together. This function was built to replace key functionality in the [MODIS Reprojection Tool](https://lpdaac.usgs.gov/tools/modis_reprojection_tool).
