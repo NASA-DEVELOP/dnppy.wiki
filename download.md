@@ -12,7 +12,7 @@ As an example, the proper syntax for the `fetch_MODIS` function (writing to jwel
     product = "MYD11A1"                  # land surface temperature
     version = "041"                      # version 041
     tiles = ["h11v05", "h12v05"]         # two tiles of interest
-    outdir = r"C:\Users\jwely\Desktop"   # local path to save files
+    outdir = r"C:\Users\jwely\test"      # local path to save files
     years = ['2015']                     # years of interest
     j_days = range(0,90)                 # only first 90 days of 2015
 
