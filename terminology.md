@@ -7,7 +7,7 @@ A function *does* something, and typically has inputs and outputs. A class *is* 
     
   output     = a_function(args)   # call function on inputs, return outputs
   watermelon = fruit_class(args)  # creates a specific instance of a class
-  watermelon.ripen(arguments)     # invokes ripen method on watermelon
+  watermelon.ripen(args)          # invokes ripen method on watermelon
 
   print watermelon.size           # view size attribute of watermelon
   print watermelon.ripeness       # view ripeness attribute of watermelon
