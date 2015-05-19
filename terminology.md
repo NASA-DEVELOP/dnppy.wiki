@@ -1,7 +1,14 @@
 This wiki strives to use the correct terminology in every explanation, but sometimes that terminology can be a bit confusing. This page is to rectify that confusion by clarifying commonly used words with a "plain English" approach. 
 
 ***
+#### Python Keywords
+Python keywords are all the short little words that have special meaning to python. These words can not be turned into variable names, as they are already reserved for the very specific function they serve in python. Keywords include things like "if, and, import, return, pass, def, class" and several others. [This tutorial](http://zetcode.com/lang/python/keywords/) has some really great examples on each keyword and how they are used.
+***
+#### Python Keyword Arguments
 
+Keyword arguments are like local version of python keywords, they have a very special meaning, but ONLY within a specific function or class.
+   
+***
 #### Functions, Classes, Methods and Objects
 A function *does* something, and typically has inputs and outputs. A class *is* something, and has attributes that describe it, as well as methods that dictate its behavior, and define how its attributes are manipulated. An object is a specific instance of a "class". For example, a class might be "fruit" that has a bunch of attributes like color, size, weight, ripeness, and price/per pound. An object might be "Watermelon" which is a specific instance of a "fruit" class. Each of the watermelons attributes would have values that describe a watermelon. A "fruit" may also have a method; functions that are very specific to the class. An example of a class method perhaps would be "ripen" which would adjust the fruits ripeness as a function of time.  Note that these principles are transferable to any other Object Oriented Programming (OOP) language, not just python. Below is example code on how each of these items are interacted with, using python syntax.
 
@@ -43,11 +50,3 @@ class fruit_class:
         self.ripeness = self.ripeness + time
         return
 ```
-***
-#### Python Keywords
-Python keywords are all the short little words that have special meaning to python. These words can not be turned into variable names, as they are already reserved for the very specific function they serve in python. Keywords include things like "if, and, import, return, pass, def, class" and several others. [This tutorial](http://zetcode.com/lang/python/keywords/) has some really great examples on each keyword and how they are used.
-***
-#### Python Keyword Arguments
-
-Keyword arguments are like local version of python keywords, they have a very special meaning, but ONLY within a specific function or class.
-    
