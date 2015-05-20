@@ -1,4 +1,4 @@
-The `raster` module is home to functions that can be used to analyze raster data from no one specific source. It includes statistics generation functions, subsetting, reprojecting, null data managing, correction functions, and others. Most functions in the `raster` module have native batch processing capability.
+The `raster` module is home to functions that can be used to analyze raster data from no one specific source. It includes statistics generation functions, subsetting, reprojecting, null data managing, correction functions, and others. Top level functions in the `raster` module have native batch processing capability.
 ***
 #### Examples
 
