@@ -7,7 +7,7 @@ Python keywords are all the short little words that have special meaning to pyth
 #### Keyword Arguments
 
 Keyword arguments are like local versions of python keywords, they have a very special meaning, but ONLY within a specific function or class.
-   
+***
 #### Magic Methods
 
 Magic methods are special methods that allow custom classes to interact with python syntax in an almost "magical" way. They are always surrounded by double underscores, such as the very common`__init__` that you may have come across already. A great guide exists on the topic already, that can be found [here](http://www.rafekettler.com/magicmethods.html)
