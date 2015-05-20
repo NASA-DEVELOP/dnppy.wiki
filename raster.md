@@ -3,6 +3,12 @@ The `raster` module is home to functions that can be used to analyze raster data
 #### Examples
 
 ***
+
+#### Class list
+
+#####`metadata`
+A special dnppy metadata class for storing raster metadata in a way that allows arcpy.Raster() style handling while using numpy arrays for data manipulation. It is created for a raster image when using the `raster.to_numpy()` function, and is required as an input when saving numpy arrays as spatially referenced raster images with the `raster.from_numpy()` function.
+
 #### Function list
 
 #####`apply_linear_correction`
