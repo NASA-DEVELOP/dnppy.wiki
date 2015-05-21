@@ -21,10 +21,13 @@ The `indir` input could be a file list, but to allow simple batching, most funct
 Next, we can mosaic very easily with 
 ```python
 
-    mosaicdir = r"C:\Users\jwely\mosaics"  # directory to place MODIS mosaics
+    mosaicdir  = r"C:\Users\jwely\mosaics"  # directory to place MODIS mosaics
+    pixel_type = "8_BIT_UNSIGNED"           # arcmap bitdepth to save rasters as
     
-    modis.mosaic(mosaicdir)
+    modis.mosaic(tifdir, mosaicdir, "8_BIT_UNSIGNED")
 ```
+
+Where `tifdir` is used as the input directory, with the same value as in the previous code snippet. In this example, the MODIS data we are working with is only 8 bit unsigned integer data, so we manually specify this instead of allowing the default 32 bit float assignment, which will make the files unnecessarily large.
 
 And thats it! You will notice it prints a summary of the different types of MODIS data it found to mosaic, including tiles, years, days, products, and suffixes (such as those generated during extraction). The mosiac function has a lot more optional inputs that a user may wish to use, but consulting help(modis.mosaic) is the best way to get all those details.  
 
