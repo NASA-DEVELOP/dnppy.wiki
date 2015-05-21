@@ -21,4 +21,4 @@ A text_data object is a very simple template structure for passing text data bet
 The simplest of functions for creating a `text_data` object. It simply reads a delimited file of any text type data.
 
 #####`read_DS3505`
-A text reading function that returns a `text_data` object for weather data of the format downloaded from this source. [http://gis.ncdc.noaa.gov/map/viewer/#app=cdo&cfg=cdo&theme=hourly&layers=1&node=gi]
+A text reading function that returns a `text_data` object for weather data of the format downloaded from this source. [http://gis.ncdc.noaa.gov/map/viewer/#app=cdo]
