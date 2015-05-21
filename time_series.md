@@ -85,8 +85,7 @@ So far, this has only introduced you to about a third of the functionality avail
 ***
 ##### `rast_series` basics
 
-A `rast_series` is a special case of a `time_series`, where each row in `rast_series.row_data` contains the values 
-`[filepath, filename, fmt_name]` for a raster image.
+The `rast_series` class is a child of `time_series` class, where each row in `rast_series.row_data` contains the values `[filepath, filename, fmt_name]` for a raster image.
 
 There are some cool functions in the `raster` module that are tailored to time series type raster images, and the `rast_series` class is a type of container to manage your raster data and pass it into more complex raster functions. This example is going to use example data following on from the [MODIS extracting and mosaicing example](https://github.com/nasa/dnppy/wiki/modis#robust-extracting-and-mosaicing).
 
