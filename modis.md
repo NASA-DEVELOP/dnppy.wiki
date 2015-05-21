@@ -24,7 +24,7 @@ Next, we can mosaic very easily with
     mosaicdir  = r"C:\Users\jwely\mosaics"  # directory to place MODIS mosaics
     pixel_type = "8_BIT_UNSIGNED"           # arcmap bitdepth to save rasters as
     
-    modis.mosaic(tifdir, mosaicdir, "8_BIT_UNSIGNED")
+    modis.mosaic(tifdir, mosaicdir, pixel_type)
 ```
 
 Where `tifdir` is used as the input directory, with the same value as in the previous code snippet. In this example, the MODIS data we are working with is only 8 bit unsigned integer data, so we manually specify this instead of allowing the default 32 bit float assignment, which will make the files unnecessarily large.
