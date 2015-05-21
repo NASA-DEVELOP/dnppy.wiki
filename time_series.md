@@ -85,8 +85,28 @@ So far, this has only introduced you to about a third of the functionality avail
 ***
 ##### `rast_series` basics
 
-There are some cool functions in the `raster` module that are tailored to time series type raster images, and the `rast_series` class is a type of container to manage your raster data and pass it into more complex raster functions.
+A `rast_series` is a special case of a `time_series`, where each row in `rast_series.row_data` contains the values 
+`[filepath, filename, fmt_name]` for a raster image.
 
+There are some cool functions in the `raster` module that are tailored to time series type raster images, and the `rast_series` class is a type of container to manage your raster data and pass it into more complex raster functions. This example is going to use example data following on from the [MODIS extracting and mosaicing example](https://github.com/nasa/dnppy/wiki/modis#robust-extracting-and-mosaicing).
+
+A `rast_series` object can be created and populated with
+
+```python
+    from dnppy import time_series
+    rs = time_series.rast_series()
+
+    rastdir  = r"C:\Users\jwely\mosaics"  # directory of our MODIS mosaics
+    fmt      = "%Y%j"
+    fmt_mask = range(9,16)
+
+    rs.from_directory(rastdir, fmt, fmt_mask)
+```
+The `rastdir` variable in this example is the same place our MODIS mosaics are stored from the MODIS mosaic example. The `fmt` variable should be familiar to you from the `time_series` example above, but the `fmt_mask` is new. The `fmt_mask` is simply a list of character locations within the filename strings where the information matching `fmt` can be found. Our filenames look something like: 
+```python
+MOD10A1.A2015001.mosaic.005.2015006011526_FracSnowCover.tif
+```
+And `fmt_mask` is simply telling us that characters 9 through 15 are where the date information can be found. Remember python counts up from zero. Next, we want to
 
 ***
 #### Class list
