@@ -3,6 +3,12 @@ The `textio` module, read like "text I/O", is a repository of functions for read
 ***
 #### Examples
 
+##### Using `ioconfig` objects
+
+##### Creating a new text reading function with `text_data` objects.
+
+##### Using a logfile
+
 ***
 #### Class list
 
