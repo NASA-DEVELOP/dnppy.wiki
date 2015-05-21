@@ -8,6 +8,10 @@ The `raster` module is home to functions that can be used to analyze raster data
 
 #####`metadata`
 A special dnppy metadata class for storing raster metadata in a way that allows arcpy.Raster() style handling while using numpy arrays for data manipulation. It is created for a raster image when using the `raster.to_numpy()` function, and is required as an input when saving numpy arrays as spatially referenced raster images with the `raster.from_numpy()` function.
+
+##### `raster_fig`
+A tiny class with three methods for plotting heads up displays of raster data in python with matplotlib. Methods include `make_fig`, `update_fig`, and `close_fig`.
+
 ***
 #### Function list
 
@@ -52,9 +56,6 @@ Converts all values within a range of input numbers to the NoData value
 
 ##### `project_resample`
 simple batch processor of feature or raster layers for projecting and resampling to match a reference file. Manual input of projection information is extremely tedious, but users can manipulate one raster of their study area to a certain projection, resolution, and spatial extent, then call `project_resample` to make all the rest of their data match its metadata.
-
-##### `raster_fig` (class)
-A tiny class with three methods for plotting heads up displays of raster data in python with matplotlib. Methods include `make_fig`, `update_fig`, and `close_fig`.
 
 ##### `raster overlap`
 Simple function to take two input rasters and find all pixels where both input rasters have valid data. Output raster is categorical, with values of 1 where rasters overlap, and a 0 everywhere else.
