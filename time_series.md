@@ -102,11 +102,27 @@ A `rast_series` object can be created and populated with
 
     rs.from_directory(rastdir, fmt, fmt_mask)
 ```
-The `rastdir` variable in this example is the same place our MODIS mosaics are stored from the MODIS mosaic example. The `fmt` variable should be familiar to you from the `time_series` example above, but the `fmt_mask` is new. The `fmt_mask` is simply a list of character locations within the filename strings where the information matching `fmt` can be found. Our filenames look something like: 
-```python
-MOD10A1.A2015001.mosaic.005.2015006011526_FracSnowCover.tif
+The `rastdir` variable in this example is the same place our MODIS mosaics are stored from the MODIS mosaic example. The `fmt` variable should be familiar to you from the `time_series` example above, but the `fmt_mask` is new. The `fmt_mask` is simply a list of character locations within the filename strings where the information matching `fmt` can be found. Our filenames look something like `MOD10A1.A2015001.mosaic.005.2015006011526_FracSnowCover.tif`. And `fmt_mask` is simply telling us that characters 9 through 15 are where the date information can be found. Remember python counts up from zero. 
+
+For this example, we want to remove all values that are not telling us about the fractional snow cover on the ground. Since these values are represented by integers 1 through 100, we can set all other values to NoData with
+
+```python    
+    rs.null_set_range(high_thresh = 100, NoData_Value = 101)
 ```
-And `fmt_mask` is simply telling us that characters 9 through 15 are where the date information can be found. Remember python counts up from zero. Next, we want to
+Which  simply calls `raster.null_set_range` on every image in this `rast_series`, and sets all numbers over 100 to equal 101, and sets 101 as the NoData_Value for these images. Now lets say we want rolling average type statistics, with a window 7 days wide to represent a week of data centered around any given day. We can divide the data in week long chunks (with overlap) in the same way we do with `time_series`.
+
+```python
+    rs.make_subsets("%d", overlap_width = 3)
+    rs.interrogate()
+```
+An overlap width of three signifies grabbing three days on each side of the center day. And now to take the statistics with.
+
+```python
+    statsdir = r"C:\Users\jwely\statistics"   # directory to save our statistics
+    rs.series_stats(statsdir)
+```
+
+Which calls the `raster.many_stats` function on every subset in this `rast_series` object. Now we have weekly snapshots for each day in our data record! You can read more about its inputs by consulting the internal help!
 
 ***
 #### Class list
