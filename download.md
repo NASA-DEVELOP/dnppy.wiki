@@ -45,6 +45,10 @@ Fetches MODIS data from one of two servers(finds the data automatically).
  - http://e4ftl01.cr.usgs.gov
  - ftp://n5eil01u.ecs.nsidc.org
 
+#####`fetch_SRTM`
+Fetches SRTM data from the server found here. Inputs lat/lon pairs. Automatically unzips them.
+http://e4ftl01.cr.usgs.gov/SRTM/
+
 #####`fetch_TRMM`
 Fetches TRMM precipitation data via ftp
 
