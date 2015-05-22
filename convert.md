@@ -2,6 +2,10 @@ The `convert` module contains functions designed to transform files from one for
 
 ***
 #### Function list
+
+#####`extract_targz`
+simple batch extractor of files with a tar.gz file extension, such as landsat tiles. Inputs either filelist or a directory with tar.gz files in it.
+
 #####`GCMO_NetCDF`
 Extracts time layers from a global climate model output netCDF layer
 
