@@ -57,7 +57,7 @@ Converts all values within a range of input numbers to the NoData value
 ##### `project_resample`
 simple batch processor of feature or raster layers for projecting and resampling to match a reference file. Manual input of projection information is extremely tedious, but users can manipulate one raster of their study area to a certain projection, resolution, and spatial extent, then call `project_resample` to make all the rest of their data match its metadata.
 
-##### `raster overlap`
+##### `raster_overlap`
 Simple function to take two input rasters and find all pixels where both input rasters have valid data. Output raster is categorical, with values of 1 where rasters overlap, and a 0 everywhere else.
 
 ##### `spatially_match`
