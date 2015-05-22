@@ -52,7 +52,7 @@ Fetches SRTM data from the server found [here](http://e4ftl01.cr.usgs.gov/SRTM/)
 Fetches TRMM precipitation data via ftp
 
 #####`fetch_landsatWELD`
-Fetches landsat WELD data products from http server at http://e4ftl01.cr.usgs.gov/WELD
+Fetches landsat WELD data products from [here](http://e4ftl01.cr.usgs.gov/WELD)
 
 #####`list_ftp`
 Low level function to list file contents of an ftp server address. Used by fetching functions.
