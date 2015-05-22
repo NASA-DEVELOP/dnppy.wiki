@@ -2,6 +2,18 @@ Landsat imagery is a versatile dataset that finds many use cases in DEVELOP. The
 ***
 #### Examples
 
+#####Converting to Top-of-Atmosphere Reflectance
+
+Raw Landsat data comes in a collection of tiff files that whose values (Digital Numbers) are on a 8-bit (Landsat 4, 5, and 7) or 16-bit (Landsat 8) scale. These tiffs often need to be converted to reflectance values, such that each pixel represents the proportion of radiation, scaled from 0 to 1, in that band's bandwidth that is reflected. Note that this includes atmospheric conditions that may be responsible for reflecting a portion of that radiation. Processing these data is now very easy in dnppy, as shown in the code below. First, import the landsat module from dnppy. Then, type in the command landsat.toa_reflectance_457 or landsat.toa_reflectance_8. The first parameter to fill out is the list of band numbers you wish to convert, which should be entered as [1,2,3,4,5,7] for example. The second parameter is the file path to the Landsat scene's metadata file, which ends in _MTL.txt. The last parameter, which is optional, is the directory you wish to deposit the output tiffs in. If left out, the output tiffs will be placed in the same folder as the input data. Now just close the parentheses and execute the command to convert the data.
+
+    from dnppy import landsat
+    
+    band_nums = [1,2,3,4,5,7]
+    meta_path = "C:\folder\LE70410362002335EDC00\LE70410362002335EDC00_MTL.txt"
+    outdir = "C:\folder\output"
+
+    landsat.toa_reflectance_457(band_nums, meta_path, outdir)
+
 ***
 #### Function list
 
