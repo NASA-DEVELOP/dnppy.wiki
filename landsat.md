@@ -70,6 +70,7 @@ Requires:
 * Path Radiance Constant: Default 0
 * Narrowband Transmissivity Constant: Default 1
 * Sky Radiance Constant: Default 0
+
 *Note: entering the default values does not correct for atmospheric effects. Constants can be calculated using MODTRAN.
 
 #####`surface_temp_457`
@@ -79,6 +80,7 @@ Requires:
 * Path Radiance Constant: Default 0
 * Narrowband Transmissivity Constant: Default 1
 * Sky Radiance Constant: Default 0
+
 *Note: entering the default values does not correct for atmospheric effects. Constants can be calculated using MODTRAN.
 
 #####`toa_radiance_8`
