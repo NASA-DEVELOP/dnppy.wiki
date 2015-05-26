@@ -44,6 +44,13 @@ class fruit_class:
 ```
 
 ***
+
+#### Magic Methods
+
+Magic methods are special methods that allow custom classes to interact with python syntax in an almost "magical" way. They are always surrounded by double underscores, such as the very common`__init__` that you may have come across already. A great guide exists on the topic already, that can be found [here](http://www.rafekettler.com/magicmethods.html)
+
+***
+
 #### Keywords
 Python keywords are all the short little words that have special meaning to python. These words can not be turned into variable names, as they are already reserved for the very specific function they serve in python. Keywords include things like "if, and, import, return, pass, def, class" and several others. [This tutorial](http://zetcode.com/lang/python/keywords/) has some really great examples on each keyword and how they are used.
 ***
@@ -51,8 +58,4 @@ Python keywords are all the short little words that have special meaning to pyth
 
 Keyword arguments are like local versions of python keywords, they have a very special meaning, but ONLY within a specific function or class. Unfinished
 ***
-#### Magic Methods
 
-Magic methods are special methods that allow custom classes to interact with python syntax in an almost "magical" way. They are always surrounded by double underscores, such as the very common`__init__` that you may have come across already. A great guide exists on the topic already, that can be found [here](http://www.rafekettler.com/magicmethods.html)
-
-***
