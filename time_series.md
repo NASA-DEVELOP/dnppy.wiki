@@ -126,7 +126,7 @@ Which calls the `raster.many_stats` function on every subset in this `rast_serie
 ***
 #### Class list
 #####[`time_series`](https://github.com/nasa/dnppy/wiki/time_series#methods-of-time_series-class)
-built to handle text data
+built to handle text data with rows of entries and columns of attributes. One column must be a time attribute in order to make use of the `time_series` module.
 #####[`rast_series`](https://github.com/nasa/dnppy/wiki/time_series#methods-of-rast_series-class)
 An extension of `time_series`, it has all the same methods with additional functions for performing time statistics on series of raster data.
 
