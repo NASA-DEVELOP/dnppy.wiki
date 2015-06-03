@@ -54,6 +54,9 @@ Fetches TRMM precipitation data via ftp
 #####`fetch_landsatWELD`
 Fetches landsat WELD data products from [here](http://e4ftl01.cr.usgs.gov/WELD)
 
+#####`fetch_Landsat8`
+Fetches landsat 8 tiles in the desired date range with the desired path/row IDs from amazon web services.
+
 #####`list_ftp`
 Low level function to list file contents of an ftp server address. Used by fetching functions.
 
