@@ -32,17 +32,6 @@ Creates a binary cloud mask tiff from Landsat 4, 5, or 7 Top-of-Atmosphere and A
 #####`apply_cloud_mask`
 Removes clouds from band tiffs in a folder using the cloud mask created with _make_cloud_mask_8_ or _make_cloud_mask_457_.
 
-#####`test_data`
-Downloads a sample scene dataset for Landsat 4, 5, 7, or 8 from USGS EarthExplorer. You must be signed in for the download to start automatically.
-
-#####`landsat_8_scene`
-Downloads a Landsat 8 scene for a desired path/row and date from 
-_Landsat on AWS_.
-* https://aws.amazon.com/public-data-sets/landsat/
-
-#####`landsat_8_series`
-Downloads all Landsat 8 scenes for a desired path/row within the specified date range.
-
 #####`grab_meta`
 Pulls and stores individual attributes from a Landsat scene's metadata file.
 
