@@ -9,8 +9,8 @@ Raw Landsat data comes in a collection of tiff files that whose values (Digital 
     from dnppy import landsat
     
     band_nums = [1,2,3,4,5,7]
-    meta_path = "C:\folder\LE70410362002335EDC00\LE70410362002335EDC00_MTL.txt"
-    outdir = "C:\folder\output"
+    meta_path = r"C:\folder\LE70410362002335EDC00\LE70410362002335EDC00_MTL.txt"
+    outdir = r"C:\folder\output"
 
     landsat.toa_reflectance_457(band_nums, meta_path, outdir)
 
