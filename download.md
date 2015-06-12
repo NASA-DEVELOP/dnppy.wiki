@@ -4,7 +4,7 @@ The `download` module houses functions for query and retrieval of data from othe
 
 ##### Fetching MODIS
 Automated download or "fetching" can be helpful for bulk data retrieval, or for enabling software to pull the most up to date data at runtime. This module has a few fetch functions for different NASA data platforms and products.
-As an example, the proper syntax for the `fetch_MODIS` function to download all available data for 2015 is
+As an example, the proper syntax for the `fetch_MODIS` function to download all available data for 2015 (January 1st through December 31st) is
 
 ```python
     from dnppy import download
