@@ -8,22 +8,18 @@ As an example, the proper syntax for the `fetch_MODIS` function (writing to jwel
 
 ```python
     from dnppy import download
+    from datetime import datetime
 
     product = "MYD11A1"                  # land surface temperature
     version = "041"                      # version 041
     tiles = ["h11v05", "h12v05"]         # two tiles of interest (SouthEast US)
     outdir = r"C:\Users\jwely\test"      # local path to save files
-    years = ['2015']                     # years of interest
-    j_days = range(0,90)                 # only first 90 days of 2015
+    start_dto  = datetime(2015,1,1)      # datetime object of start date
+    end_dto    = datetime(2015,12,31)    # datetime object of end date
 
     download.fetch_MODIS(product, version, tiles, outdir, years, j_days)
 ```
 
-or, alternatively if we were just interested in downloading the entire year, we could set `j_days` keyword equal to `False`
-
-```python
-    download.fetch_MODIS(product, version, tiles, outdir, years, j_days = False)
-```
 The other fetching functions work similarly.
 
 ***
@@ -62,5 +58,4 @@ Low level function to list file contents of an ftp server address. Used by fetch
 
 #####`list_http`
 Low level function to list file contents of an http server address. Used by fetching functions.
-
 
