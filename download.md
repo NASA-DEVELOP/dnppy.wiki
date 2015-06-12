@@ -33,7 +33,7 @@ Downloads just a single url. Supports http and ftp download protocols with authe
 #####`download_urls`
 Batch version of `download_url`
 
-#####`fetch_GPM`
+#####`fetch_GPM_IMERG`
 Fetches GPM data via ftp server from http://pps.gsfc.nasa.gov/
 
 #####`fetch_MODIS`
