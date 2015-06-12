@@ -14,8 +14,8 @@ As an example, the proper syntax for the `fetch_MODIS` function (writing to jwel
     version = "041"                      # version 041
     tiles = ["h11v05", "h12v05"]         # two tiles of interest (SouthEast US)
     outdir = r"C:\Users\jwely\test"      # local path to save files
-    start_dto  = datetime(2015,1,1)      # datetime object of start date
-    end_dto    = datetime(2015,12,31)    # datetime object of end date
+    start_dto = datetime(2015,1,1)       # datetime object of start date
+    end_dto = datetime(2015,12,31)       # datetime object of end date
 
     download.fetch_MODIS(product, version, tiles, outdir, years, j_days)
 ```
