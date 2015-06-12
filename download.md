@@ -34,7 +34,7 @@ Downloads just a single url. Supports http and ftp download protocols with authe
 Batch version of `download_url`
 
 #####`fetch_GPM_IMERG`
-Fetches GPM data via ftp server from http://pps.gsfc.nasa.gov/
+Fetches GPM data via ftp server from at ftp://jsimpson.pps.eosdis.nasa.gov. You can read more about data access and register for username and password at http://pmm.nasa.gov/data-access/downloads/gpm
 
 #####`fetch_MODIS`
 Fetches MODIS data from one of two servers(finds the data automatically). 
@@ -58,4 +58,3 @@ Low level function to list file contents of an ftp server address. Used by fetch
 
 #####`list_http`
 Low level function to list file contents of an http server address. Used by fetching functions.
-
