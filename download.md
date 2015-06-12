@@ -4,7 +4,7 @@ The `download` module houses functions for query and retrieval of data from othe
 
 ##### Fetching MODIS
 Automated download or "fetching" can be helpful for bulk data retrieval, or for enabling software to pull the most up to date data at runtime. This module has a few fetch functions for different NASA data platforms and products.
-As an example, the proper syntax for the `fetch_MODIS` function is
+As an example, the proper syntax for the `fetch_MODIS` function to download all available data for 2015 is
 
 ```python
     from dnppy import download
@@ -17,7 +17,7 @@ As an example, the proper syntax for the `fetch_MODIS` function is
     start_dto = datetime(2015,1,1)       # datetime object of start date
     end_dto = datetime(2015,12,31)       # datetime object of end date
 
-    download.fetch_MODIS(product, version, tiles, outdir, years, j_days)
+    download.fetch_MODIS(product, version, tiles, outdir, start_dto, end_dto)
 ```
 
 The other fetching functions work similarly.
