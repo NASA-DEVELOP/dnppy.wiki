@@ -52,6 +52,9 @@ Simple function to input a list of files, and remove any entry that does not lea
 #####`from_numpy`
 One of the workhorse functions of the `raster` module. This function inputs a numpy array and a metadata object as output from the `raster.to_numpy` function.
 
+#####`gap_fill_interpolate`
+fills gaps in a single raster by kriging interpolation. This should only be used to fill small gaps in presumed continuous data sets like a DEM. This function is processing intensive, and may take a while to execute.
+
 #####`grab_info`
 Interprets filenames of common NASA EOS data products and turn it into a type of metadata called `info_object`. Calling this function on a MODIS data product for example will produce an `info_object` with attributes of product, year, j_day, tile, type, version, day, and suffix, among others.
 
@@ -63,6 +66,9 @@ For an input filepath, returns True if that filepath leads to a valid raster ima
 
 #####`many_stats`
 Used to take statistics on a list of rasters, such as the average, the number of valid pixels, the standard deviation, and the sum. Has the ability to disregard NoData values as well as values outside of user defined thresholds.
+
+#####`new_mosaic`
+Creates a new raster dataset mosaic of input rasters by wrapping the `arcpy.MosaicToNewRaster_management` function for an input list of filepaths to raster data
 
 #####`null_define`
 Defines the NoData value on one or more rasters
