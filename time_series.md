@@ -1,7 +1,7 @@
 The `time_series` module is centered around the `time_series` class. One or more `time_series` objects should be central to any data analysis task that examines temporal relationships in data sets of raster or tabular format. This module also houses the `rast_series` class, which is an extension of `time_series` for handling filepaths to raster data.
 ***
 #### Examples
-##### `time_series` basics
+##### `time_series_class` basics
 Users with text data, or sequential raster images with identical spatial extents may wish to perform time specific operations on that data set. A time_series object may be easily used to perform tasks like subsetting, plotting, sorting, taking statistics, interpolating between values, sanitizing data for bad entries, and more.
 
 This use case below is an example of using weather data downloaded from [this NOAA website](http://gis.ncdc.noaa.gov/map/viewer/#app=cdo&cfg=cdo&theme=hourly&layers=1&node=gi). Firstly, take a look at the format of this [test weather data](https://github.com/nasa/dnppy/blob/master/dnppy_install/time_series/test_data/weather_dat.txt), and take special note of the column labeled `"YR--MODAHRMN"` and the format of it. 
@@ -22,9 +22,9 @@ We now have `text_data` object. To read more about `text_data` objects, check ou
 To turn this tdo into a `time_series`, we can do
 
 ```python
-    from dnppy.time_series import time_series    # import the time_series class
+    from dnppy import time_series                # import the time_series class
 
-    ts = time_series('weather_data')             # name ts as "weather_data"
+    ts = time_series.time_series_class('weather_data')  
     ts.from_tdo(tdo)                             # use contents of the tdo
 
     print(ts.headers)                            # print the headers
@@ -83,17 +83,17 @@ Now we actually have three days in our `jul21` time series. And we are happy wit
 So far, this has only introduced you to about a third of the functionality available in the time_series module, but it should be enough to get you started. Consult the internal help docs and function list below to learn more!
 
 ***
-##### `rast_series` basics
+##### `rast_series_class` basics
 
-The `rast_series` class is a child of `time_series` class, where each row in `rast_series.row_data` contains the values `[filepath, filename, fmt_name]` for a raster image.
+The `rast_series_class` class is a child of `time_series` class, where each row in `rast_series_class.row_data` contains the values `[filepath, filename, fmt_name]` for a raster image.
 
-There are some cool functions in the `raster` module that are tailored to time series type raster images, and the `rast_series` class is a type of container to manage your raster data and pass it into more complex raster functions. This example is going to use example data following on from the [MODIS extracting and mosaicing example](https://github.com/nasa/dnppy/wiki/modis#robust-extracting-and-mosaicing).
+There are some cool functions in the `raster` module that are tailored to time series type raster images, and the `rast_series_class` is a type of container to manage your raster data and pass it into more complex raster functions. This example is going to use example data following on from the [MODIS extracting and mosaicing example](https://github.com/nasa/dnppy/wiki/modis#robust-extracting-and-mosaicing).
 
-A `rast_series` object can be created and populated with
+A `rast_series_class` object can be created and populated with
 
 ```python
     from dnppy import time_series
-    rs = time_series.rast_series()
+    rs = time_series.rast_series_class()
 
     rastdir  = r"C:\Users\jwely\mosaics"  # directory of our MODIS mosaics
     fmt      = "%Y%j"
@@ -125,13 +125,13 @@ Which calls the `raster.many_stats` function on every subset in this `rast_serie
 
 ***
 #### Class list
-#####[`time_series`](https://github.com/nasa/dnppy/wiki/time_series#methods-of-time_series-class)
+#####[`time_series_class`](https://github.com/nasa/dnppy/wiki/time_series#methods-of-time_series-class)
 built to handle text data with rows of entries and columns of attributes. One column must be a time attribute in order to make use of the `time_series` module.
-#####[`rast_series`](https://github.com/nasa/dnppy/wiki/time_series#methods-of-rast_series-class)
+#####[`rast_series_class`](https://github.com/nasa/dnppy/wiki/time_series#methods-of-rast_series-class)
 An extension of `time_series`, it has all the same methods with additional functions for performing time statistics on series of raster data.
 
 ***
-#### Methods of `time_series` class
+#### Methods of `time_series_class`
 #####`add_mono_time`
 Adds a monotonically increasing time column with units of decimal days to the time_series row data. Counts up from the start time.
 #####`build_col_data`
@@ -172,8 +172,8 @@ creates a new `time_series` object which is built from the column statistics of 
 writes this time_series to a csv file. Does not preserve subset information.
 
 *** 
-#### Methods of `rast_series` class
-Since this class is an extension of the time_series class, it has all the same methods with a few extras added in for handling time series raster data.
+#### Methods of `rast_series_class`
+Since this class is an extension of the time_series class, it has **all the same methods** with a few extras added in for handling time series raster data.
 
 #####`from_directory`
 Automatically populates the raster series with files in a directory and passes that list of rasters to the `from_rastlist` method. Users could achieve the same effect by using the `core.list_files` function with greater control.
