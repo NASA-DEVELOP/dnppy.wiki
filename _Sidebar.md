@@ -8,6 +8,7 @@
   - [download](https://github.com/nasa/dnppy/wiki/download)  
   - [landsat](https://github.com/nasa/dnppy/wiki/landsat) 
   - [modis](https://github.com/nasa/dnppy/wiki/modis)  
+  - [radar](https://github.com/nasa/dnppy/wiki/radar)
   - [raster](https://github.com/nasa/dnppy/wiki/raster) 
   - [solar](https://github.com/nasa/dnppy/wiki/solar)  
   - [textio](https://github.com/nasa/dnppy/wiki/textio)   
