@@ -28,4 +28,5 @@ Builds a header file for the input UAVSAR .grd file, allowing the data to be rea
 
 #####`decibel_convert`
 Converts the input UAVSAR .grd file into units of decibels.
+
 *Note that a .hdr file must be created and accompany the .grd/.inc files for this to work
