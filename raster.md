@@ -55,6 +55,9 @@ One of the workhorse functions of the `raster` module. This function inputs a nu
 #####`gap_fill_interpolate`
 fills gaps in a single raster by kriging interpolation. This should only be used to fill small gaps in presumed continuous data sets like a DEM. This function is processing intensive, and may take a while to execute.
 
+#####`gap_fill_temporal`
+fills gaps in a raster by taking data from succeeding rasters in a list.
+
 #####`grab_info`
 Interprets filenames of common NASA EOS data products and turn it into a type of metadata called `info_object`. Calling this function on a MODIS data product for example will produce an `info_object` with attributes of product, year, j_day, tile, type, version, day, and suffix, among others.
 
