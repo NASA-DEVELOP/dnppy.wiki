@@ -1,8 +1,6 @@
 ## Quick Start Menu
 
 1. **[Home](https://github.com/nasa/dnppy/wiki)**  
-2. **[Development Strategy](https://github.com/nasa/dnppy/wiki/Development-Strategy)**  
-3. **[Modules](https://github.com/nasa/dnppy/wiki/modules)** 
   - [core](https://github.com/nasa/dnppy/wiki/core) 
   - [convert](https://github.com/nasa/dnppy/wiki/convert)
   - [download](https://github.com/nasa/dnppy/wiki/download)  
@@ -13,5 +11,3 @@
   - [solar](https://github.com/nasa/dnppy/wiki/solar)  
   - [textio](https://github.com/nasa/dnppy/wiki/textio)   
   - [time_series](https://github.com/nasa/dnppy/wiki/time_series)
-4. **[Terminology](https://github.com/nasa/dnppy/wiki/Terminology)**
-5. **[Python Gotchas](https://github.com/nasa/dnppy/wiki/Python-gotchas)**
